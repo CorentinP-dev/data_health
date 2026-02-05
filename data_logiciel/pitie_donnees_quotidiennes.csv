@@ -1,0 +1,1831 @@
+Date,Jour_semaine,Jour_semaine_fr,Semaine,Mois,Discipline,Lits_total,Entrees,Sorties,Lits_occupes,Lits_disponibles,Taux_occupation_%,Duree_sejour_moyen_jours
+2024-01-01,Monday,Lundi,1,1,Chirurgie,390,50,31,282,108,72.3,5.5
+2024-01-01,Monday,Lundi,1,1,Gynéco-Obstétrique,46,12,12,41,5,89.1,4.0
+2024-01-01,Monday,Lundi,1,1,Médecine,732,113,101,692,40,94.5,6.5
+2024-01-01,Monday,Lundi,1,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-01-01,Monday,Lundi,1,1,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-01-02,Tuesday,Mardi,1,1,Chirurgie,390,55,56,281,109,72.1,5.5
+2024-01-02,Tuesday,Mardi,1,1,Gynéco-Obstétrique,46,11,9,43,3,93.5,4.0
+2024-01-02,Tuesday,Mardi,1,1,Médecine,732,115,138,669,63,91.4,6.5
+2024-01-02,Tuesday,Mardi,1,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,67,19,77.9,25.6
+2024-01-02,Tuesday,Mardi,1,1,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-01-03,Wednesday,Mercredi,1,1,Chirurgie,390,49,61,269,121,69.0,5.5
+2024-01-03,Wednesday,Mercredi,1,1,Gynéco-Obstétrique,46,9,12,40,6,87.0,4.0
+2024-01-03,Wednesday,Mercredi,1,1,Médecine,732,101,98,672,60,91.8,6.5
+2024-01-03,Wednesday,Mercredi,1,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-01-03,Wednesday,Mercredi,1,1,Soins de suite et réadaptation,75,2,1,66,9,88.0,36.9
+2024-01-04,Thursday,Jeudi,1,1,Chirurgie,390,59,58,270,120,69.2,5.5
+2024-01-04,Thursday,Jeudi,1,1,Gynéco-Obstétrique,46,11,12,39,7,84.8,4.0
+2024-01-04,Thursday,Jeudi,1,1,Médecine,732,130,119,683,49,93.3,6.5
+2024-01-04,Thursday,Jeudi,1,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,68,18,79.1,25.6
+2024-01-04,Thursday,Jeudi,1,1,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-01-05,Friday,Vendredi,1,1,Chirurgie,390,34,36,268,122,68.7,5.5
+2024-01-05,Friday,Vendredi,1,1,Gynéco-Obstétrique,46,9,9,39,7,84.8,4.0
+2024-01-05,Friday,Vendredi,1,1,Médecine,732,98,116,665,67,90.8,6.5
+2024-01-05,Friday,Vendredi,1,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-01-05,Friday,Vendredi,1,1,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-01-06,Saturday,Samedi,1,1,Chirurgie,390,43,48,263,127,67.4,5.5
+2024-01-06,Saturday,Samedi,1,1,Gynéco-Obstétrique,46,7,8,38,8,82.6,4.0
+2024-01-06,Saturday,Samedi,1,1,Médecine,732,98,92,671,61,91.7,6.5
+2024-01-06,Saturday,Samedi,1,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,67,19,77.9,25.6
+2024-01-06,Saturday,Samedi,1,1,Soins de suite et réadaptation,75,2,1,67,8,89.3,36.9
+2024-01-07,Sunday,Dimanche,1,1,Chirurgie,390,51,40,274,116,70.3,5.5
+2024-01-07,Sunday,Dimanche,1,1,Gynéco-Obstétrique,46,11,8,41,5,89.1,4.0
+2024-01-07,Sunday,Dimanche,1,1,Médecine,732,109,63,717,15,98.0,6.5
+2024-01-07,Sunday,Dimanche,1,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-01-07,Sunday,Dimanche,1,1,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-01-08,Monday,Lundi,2,1,Chirurgie,390,49,42,281,109,72.1,5.5
+2024-01-08,Monday,Lundi,2,1,Gynéco-Obstétrique,46,11,9,43,3,93.5,4.0
+2024-01-08,Monday,Lundi,2,1,Médecine,732,78,97,698,34,95.4,6.5
+2024-01-08,Monday,Lundi,2,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-01-08,Monday,Lundi,2,1,Soins de suite et réadaptation,75,1,2,66,9,88.0,36.9
+2024-01-09,Tuesday,Mardi,2,1,Chirurgie,390,43,36,288,102,73.8,5.5
+2024-01-09,Tuesday,Mardi,2,1,Gynéco-Obstétrique,46,10,8,45,1,97.8,4.0
+2024-01-09,Tuesday,Mardi,2,1,Médecine,732,89,114,673,59,91.9,6.5
+2024-01-09,Tuesday,Mardi,2,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-01-09,Tuesday,Mardi,2,1,Soins de suite et réadaptation,75,2,1,67,8,89.3,36.9
+2024-01-10,Wednesday,Mercredi,2,1,Chirurgie,390,41,38,291,99,74.6,5.5
+2024-01-10,Wednesday,Mercredi,2,1,Gynéco-Obstétrique,46,10,6,46,0,100.0,4.0
+2024-01-10,Wednesday,Mercredi,2,1,Médecine,732,91,74,690,42,94.3,6.5
+2024-01-10,Wednesday,Mercredi,2,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,68,18,79.1,25.6
+2024-01-10,Wednesday,Mercredi,2,1,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-01-11,Thursday,Jeudi,2,1,Chirurgie,390,40,64,267,123,68.5,5.5
+2024-01-11,Thursday,Jeudi,2,1,Gynéco-Obstétrique,46,10,7,46,0,100.0,4.0
+2024-01-11,Thursday,Jeudi,2,1,Médecine,732,128,101,717,15,98.0,6.5
+2024-01-11,Thursday,Jeudi,2,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,67,19,77.9,25.6
+2024-01-11,Thursday,Jeudi,2,1,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-01-12,Friday,Vendredi,2,1,Chirurgie,390,40,67,240,150,61.5,5.5
+2024-01-12,Friday,Vendredi,2,1,Gynéco-Obstétrique,46,12,13,45,1,97.8,4.0
+2024-01-12,Friday,Vendredi,2,1,Médecine,732,106,78,732,0,100.0,6.5
+2024-01-12,Friday,Vendredi,2,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,68,18,79.1,25.6
+2024-01-12,Friday,Vendredi,2,1,Soins de suite et réadaptation,75,2,1,68,7,90.7,36.9
+2024-01-13,Saturday,Samedi,2,1,Chirurgie,390,51,45,246,144,63.1,5.5
+2024-01-13,Saturday,Samedi,2,1,Gynéco-Obstétrique,46,11,14,42,4,91.3,4.0
+2024-01-13,Saturday,Samedi,2,1,Médecine,732,96,115,713,19,97.4,6.5
+2024-01-13,Saturday,Samedi,2,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,67,19,77.9,25.6
+2024-01-13,Saturday,Samedi,2,1,Soins de suite et réadaptation,75,1,1,68,7,90.7,36.9
+2024-01-14,Sunday,Dimanche,2,1,Chirurgie,390,41,50,237,153,60.8,5.5
+2024-01-14,Sunday,Dimanche,2,1,Gynéco-Obstétrique,46,8,14,36,10,78.3,4.0
+2024-01-14,Sunday,Dimanche,2,1,Médecine,732,87,117,683,49,93.3,6.5
+2024-01-14,Sunday,Dimanche,2,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,66,20,76.7,25.6
+2024-01-14,Sunday,Dimanche,2,1,Soins de suite et réadaptation,75,2,1,69,6,92.0,36.9
+2024-01-15,Monday,Lundi,3,1,Chirurgie,390,43,44,236,154,60.5,5.5
+2024-01-15,Monday,Lundi,3,1,Gynéco-Obstétrique,46,11,8,39,7,84.8,4.0
+2024-01-15,Monday,Lundi,3,1,Médecine,732,95,98,680,52,92.9,6.5
+2024-01-15,Monday,Lundi,3,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-01-15,Monday,Lundi,3,1,Soins de suite et réadaptation,75,1,2,68,7,90.7,36.9
+2024-01-16,Tuesday,Mardi,3,1,Chirurgie,390,62,42,256,134,65.6,5.5
+2024-01-16,Tuesday,Mardi,3,1,Gynéco-Obstétrique,46,12,7,44,2,95.7,4.0
+2024-01-16,Tuesday,Mardi,3,1,Médecine,732,95,143,632,100,86.3,6.5
+2024-01-16,Tuesday,Mardi,3,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,66,20,76.7,25.6
+2024-01-16,Tuesday,Mardi,3,1,Soins de suite et réadaptation,75,2,1,69,6,92.0,36.9
+2024-01-17,Wednesday,Mercredi,3,1,Chirurgie,390,55,39,272,118,69.7,5.5
+2024-01-17,Wednesday,Mercredi,3,1,Gynéco-Obstétrique,46,9,9,44,2,95.7,4.0
+2024-01-17,Wednesday,Mercredi,3,1,Médecine,732,105,76,661,71,90.3,6.5
+2024-01-17,Wednesday,Mercredi,3,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,66,20,76.7,25.6
+2024-01-17,Wednesday,Mercredi,3,1,Soins de suite et réadaptation,75,1,2,68,7,90.7,36.9
+2024-01-18,Thursday,Jeudi,3,1,Chirurgie,390,47,66,253,137,64.9,5.5
+2024-01-18,Thursday,Jeudi,3,1,Gynéco-Obstétrique,46,9,8,45,1,97.8,4.0
+2024-01-18,Thursday,Jeudi,3,1,Médecine,732,118,76,703,29,96.0,6.5
+2024-01-18,Thursday,Jeudi,3,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-01-18,Thursday,Jeudi,3,1,Soins de suite et réadaptation,75,1,2,67,8,89.3,36.9
+2024-01-19,Friday,Vendredi,3,1,Chirurgie,390,43,62,234,156,60.0,5.5
+2024-01-19,Friday,Vendredi,3,1,Gynéco-Obstétrique,46,12,10,46,0,100.0,4.0
+2024-01-19,Friday,Vendredi,3,1,Médecine,732,108,65,732,0,100.0,6.5
+2024-01-19,Friday,Vendredi,3,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-01-19,Friday,Vendredi,3,1,Soins de suite et réadaptation,75,1,2,66,9,88.0,36.9
+2024-01-20,Saturday,Samedi,3,1,Chirurgie,390,52,37,249,141,63.8,5.5
+2024-01-20,Saturday,Samedi,3,1,Gynéco-Obstétrique,46,10,10,46,0,100.0,4.0
+2024-01-20,Saturday,Samedi,3,1,Médecine,732,84,117,699,33,95.5,6.5
+2024-01-20,Saturday,Samedi,3,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-01-20,Saturday,Samedi,3,1,Soins de suite et réadaptation,75,1,2,65,10,86.7,36.9
+2024-01-21,Sunday,Dimanche,3,1,Chirurgie,390,52,54,247,143,63.3,5.5
+2024-01-21,Sunday,Dimanche,3,1,Gynéco-Obstétrique,46,7,12,41,5,89.1,4.0
+2024-01-21,Sunday,Dimanche,3,1,Médecine,732,117,111,705,27,96.3,6.5
+2024-01-21,Sunday,Dimanche,3,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-01-21,Sunday,Dimanche,3,1,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-01-22,Monday,Lundi,4,1,Chirurgie,390,52,30,269,121,69.0,5.5
+2024-01-22,Monday,Lundi,4,1,Gynéco-Obstétrique,46,7,10,38,8,82.6,4.0
+2024-01-22,Monday,Lundi,4,1,Médecine,732,103,101,707,25,96.6,6.5
+2024-01-22,Monday,Lundi,4,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,65,21,75.6,25.6
+2024-01-22,Monday,Lundi,4,1,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-01-23,Tuesday,Mardi,4,1,Chirurgie,390,42,46,265,125,67.9,5.5
+2024-01-23,Tuesday,Mardi,4,1,Gynéco-Obstétrique,46,8,13,33,13,71.7,4.0
+2024-01-23,Tuesday,Mardi,4,1,Médecine,732,82,93,696,36,95.1,6.5
+2024-01-23,Tuesday,Mardi,4,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,64,22,74.4,25.6
+2024-01-23,Tuesday,Mardi,4,1,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-01-24,Wednesday,Mercredi,4,1,Chirurgie,390,47,54,258,132,66.2,5.5
+2024-01-24,Wednesday,Mercredi,4,1,Gynéco-Obstétrique,46,11,8,36,10,78.3,4.0
+2024-01-24,Wednesday,Mercredi,4,1,Médecine,732,98,129,665,67,90.8,6.5
+2024-01-24,Wednesday,Mercredi,4,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-01-24,Wednesday,Mercredi,4,1,Soins de suite et réadaptation,75,2,1,65,10,86.7,36.9
+2024-01-25,Thursday,Jeudi,4,1,Chirurgie,390,48,34,272,118,69.7,5.5
+2024-01-25,Thursday,Jeudi,4,1,Gynéco-Obstétrique,46,12,7,41,5,89.1,4.0
+2024-01-25,Thursday,Jeudi,4,1,Médecine,732,110,66,709,23,96.9,6.5
+2024-01-25,Thursday,Jeudi,4,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,65,21,75.6,25.6
+2024-01-25,Thursday,Jeudi,4,1,Soins de suite et réadaptation,75,2,1,66,9,88.0,36.9
+2024-01-26,Friday,Vendredi,4,1,Chirurgie,390,50,55,267,123,68.5,5.5
+2024-01-26,Friday,Vendredi,4,1,Gynéco-Obstétrique,46,11,10,42,4,91.3,4.0
+2024-01-26,Friday,Vendredi,4,1,Médecine,732,110,100,719,13,98.2,6.5
+2024-01-26,Friday,Vendredi,4,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-01-26,Friday,Vendredi,4,1,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-01-27,Saturday,Samedi,4,1,Chirurgie,390,51,59,259,131,66.4,5.5
+2024-01-27,Saturday,Samedi,4,1,Gynéco-Obstétrique,46,10,13,39,7,84.8,4.0
+2024-01-27,Saturday,Samedi,4,1,Médecine,732,94,124,689,43,94.1,6.5
+2024-01-27,Saturday,Samedi,4,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,66,20,76.7,25.6
+2024-01-27,Saturday,Samedi,4,1,Soins de suite et réadaptation,75,1,2,65,10,86.7,36.9
+2024-01-28,Sunday,Dimanche,4,1,Chirurgie,390,53,51,261,129,66.9,5.5
+2024-01-28,Sunday,Dimanche,4,1,Gynéco-Obstétrique,46,11,10,40,6,87.0,4.0
+2024-01-28,Sunday,Dimanche,4,1,Médecine,732,121,125,685,47,93.6,6.5
+2024-01-28,Sunday,Dimanche,4,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,65,21,75.6,25.6
+2024-01-28,Sunday,Dimanche,4,1,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-01-29,Monday,Lundi,5,1,Chirurgie,390,47,31,277,113,71.0,5.5
+2024-01-29,Monday,Lundi,5,1,Gynéco-Obstétrique,46,7,8,39,7,84.8,4.0
+2024-01-29,Monday,Lundi,5,1,Médecine,732,92,98,679,53,92.8,6.5
+2024-01-29,Monday,Lundi,5,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,66,20,76.7,25.6
+2024-01-29,Monday,Lundi,5,1,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-01-30,Tuesday,Mardi,5,1,Chirurgie,390,50,52,275,115,70.5,5.5
+2024-01-30,Tuesday,Mardi,5,1,Gynéco-Obstétrique,46,10,9,40,6,87.0,4.0
+2024-01-30,Tuesday,Mardi,5,1,Médecine,732,110,124,665,67,90.8,6.5
+2024-01-30,Tuesday,Mardi,5,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-01-30,Tuesday,Mardi,5,1,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-01-31,Wednesday,Mercredi,5,1,Chirurgie,390,49,37,287,103,73.6,5.5
+2024-01-31,Wednesday,Mercredi,5,1,Gynéco-Obstétrique,46,8,14,34,12,73.9,4.0
+2024-01-31,Wednesday,Mercredi,5,1,Médecine,732,97,98,664,68,90.7,6.5
+2024-01-31,Wednesday,Mercredi,5,1,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,65,21,75.6,25.6
+2024-01-31,Wednesday,Mercredi,5,1,Soins de suite et réadaptation,75,2,1,65,10,86.7,36.9
+2024-02-01,Thursday,Jeudi,5,2,Chirurgie,390,39,63,263,127,67.4,5.5
+2024-02-01,Thursday,Jeudi,5,2,Gynéco-Obstétrique,46,12,9,37,9,80.4,4.0
+2024-02-01,Thursday,Jeudi,5,2,Médecine,732,87,77,674,58,92.1,6.5
+2024-02-01,Thursday,Jeudi,5,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,65,21,75.6,25.6
+2024-02-01,Thursday,Jeudi,5,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-02,Friday,Vendredi,5,2,Chirurgie,390,47,54,256,134,65.6,5.5
+2024-02-02,Friday,Vendredi,5,2,Gynéco-Obstétrique,46,10,8,39,7,84.8,4.0
+2024-02-02,Friday,Vendredi,5,2,Médecine,732,118,131,661,71,90.3,6.5
+2024-02-02,Friday,Vendredi,5,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,66,20,76.7,25.6
+2024-02-02,Friday,Vendredi,5,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-03,Saturday,Samedi,5,2,Chirurgie,390,47,46,257,133,65.9,5.5
+2024-02-03,Saturday,Samedi,5,2,Gynéco-Obstétrique,46,8,9,38,8,82.6,4.0
+2024-02-03,Saturday,Samedi,5,2,Médecine,732,104,122,643,89,87.8,6.5
+2024-02-03,Saturday,Samedi,5,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,67,19,77.9,25.6
+2024-02-03,Saturday,Samedi,5,2,Soins de suite et réadaptation,75,2,1,66,9,88.0,36.9
+2024-02-04,Sunday,Dimanche,5,2,Chirurgie,390,54,41,270,120,69.2,5.5
+2024-02-04,Sunday,Dimanche,5,2,Gynéco-Obstétrique,46,10,7,41,5,89.1,4.0
+2024-02-04,Sunday,Dimanche,5,2,Médecine,732,111,86,668,64,91.3,6.5
+2024-02-04,Sunday,Dimanche,5,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-02-04,Sunday,Dimanche,5,2,Soins de suite et réadaptation,75,1,2,65,10,86.7,36.9
+2024-02-05,Monday,Lundi,6,2,Chirurgie,390,48,44,274,116,70.3,5.5
+2024-02-05,Monday,Lundi,6,2,Gynéco-Obstétrique,46,10,9,42,4,91.3,4.0
+2024-02-05,Monday,Lundi,6,2,Médecine,732,111,134,645,87,88.1,6.5
+2024-02-05,Monday,Lundi,6,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,68,18,79.1,25.6
+2024-02-05,Monday,Lundi,6,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-06,Tuesday,Mardi,6,2,Chirurgie,390,44,46,272,118,69.7,5.5
+2024-02-06,Tuesday,Mardi,6,2,Gynéco-Obstétrique,46,7,8,41,5,89.1,4.0
+2024-02-06,Tuesday,Mardi,6,2,Médecine,732,104,130,619,113,84.6,6.5
+2024-02-06,Tuesday,Mardi,6,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-02-06,Tuesday,Mardi,6,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-07,Wednesday,Mercredi,6,2,Chirurgie,390,49,44,277,113,71.0,5.5
+2024-02-07,Wednesday,Mercredi,6,2,Gynéco-Obstétrique,46,9,14,36,10,78.3,4.0
+2024-02-07,Wednesday,Mercredi,6,2,Médecine,732,73,110,582,150,79.5,6.5
+2024-02-07,Wednesday,Mercredi,6,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,69,17,80.2,25.6
+2024-02-07,Wednesday,Mercredi,6,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-08,Thursday,Jeudi,6,2,Chirurgie,390,56,41,292,98,74.9,5.5
+2024-02-08,Thursday,Jeudi,6,2,Gynéco-Obstétrique,46,11,6,41,5,89.1,4.0
+2024-02-08,Thursday,Jeudi,6,2,Médecine,732,106,84,604,128,82.5,6.5
+2024-02-08,Thursday,Jeudi,6,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,68,18,79.1,25.6
+2024-02-08,Thursday,Jeudi,6,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-09,Friday,Vendredi,6,2,Chirurgie,390,46,48,290,100,74.4,5.5
+2024-02-09,Friday,Vendredi,6,2,Gynéco-Obstétrique,46,11,7,45,1,97.8,4.0
+2024-02-09,Friday,Vendredi,6,2,Médecine,732,106,55,655,77,89.5,6.5
+2024-02-09,Friday,Vendredi,6,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,69,17,80.2,25.6
+2024-02-09,Friday,Vendredi,6,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-10,Saturday,Samedi,6,2,Chirurgie,390,58,54,294,96,75.4,5.5
+2024-02-10,Saturday,Samedi,6,2,Gynéco-Obstétrique,46,12,10,46,0,100.0,4.0
+2024-02-10,Saturday,Samedi,6,2,Médecine,732,102,107,650,82,88.8,6.5
+2024-02-10,Saturday,Samedi,6,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,69,17,80.2,25.6
+2024-02-10,Saturday,Samedi,6,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-11,Sunday,Dimanche,6,2,Chirurgie,390,55,37,312,78,80.0,5.5
+2024-02-11,Sunday,Dimanche,6,2,Gynéco-Obstétrique,46,10,14,42,4,91.3,4.0
+2024-02-11,Sunday,Dimanche,6,2,Médecine,732,128,89,689,43,94.1,6.5
+2024-02-11,Sunday,Dimanche,6,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,69,17,80.2,25.6
+2024-02-11,Sunday,Dimanche,6,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-12,Monday,Lundi,7,2,Chirurgie,390,49,66,295,95,75.6,5.5
+2024-02-12,Monday,Lundi,7,2,Gynéco-Obstétrique,46,8,7,43,3,93.5,4.0
+2024-02-12,Monday,Lundi,7,2,Médecine,732,92,95,686,46,93.7,6.5
+2024-02-12,Monday,Lundi,7,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,68,18,79.1,25.6
+2024-02-12,Monday,Lundi,7,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-13,Tuesday,Mardi,7,2,Chirurgie,390,48,65,278,112,71.3,5.5
+2024-02-13,Tuesday,Mardi,7,2,Gynéco-Obstétrique,46,9,12,40,6,87.0,4.0
+2024-02-13,Tuesday,Mardi,7,2,Médecine,732,119,112,693,39,94.7,6.5
+2024-02-13,Tuesday,Mardi,7,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-02-13,Tuesday,Mardi,7,2,Soins de suite et réadaptation,75,2,1,66,9,88.0,36.9
+2024-02-14,Wednesday,Mercredi,7,2,Chirurgie,390,43,64,257,133,65.9,5.5
+2024-02-14,Wednesday,Mercredi,7,2,Gynéco-Obstétrique,46,8,6,42,4,91.3,4.0
+2024-02-14,Wednesday,Mercredi,7,2,Médecine,732,97,117,673,59,91.9,6.5
+2024-02-14,Wednesday,Mercredi,7,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-02-14,Wednesday,Mercredi,7,2,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-02-15,Thursday,Jeudi,7,2,Chirurgie,390,62,43,276,114,70.8,5.5
+2024-02-15,Thursday,Jeudi,7,2,Gynéco-Obstétrique,46,9,11,40,6,87.0,4.0
+2024-02-15,Thursday,Jeudi,7,2,Médecine,732,107,123,657,75,89.8,6.5
+2024-02-15,Thursday,Jeudi,7,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-02-15,Thursday,Jeudi,7,2,Soins de suite et réadaptation,75,2,1,67,8,89.3,36.9
+2024-02-16,Friday,Vendredi,7,2,Chirurgie,390,44,64,256,134,65.6,5.5
+2024-02-16,Friday,Vendredi,7,2,Gynéco-Obstétrique,46,12,9,43,3,93.5,4.0
+2024-02-16,Friday,Vendredi,7,2,Médecine,732,94,94,657,75,89.8,6.5
+2024-02-16,Friday,Vendredi,7,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-02-16,Friday,Vendredi,7,2,Soins de suite et réadaptation,75,1,2,66,9,88.0,36.9
+2024-02-17,Saturday,Samedi,7,2,Chirurgie,390,59,41,274,116,70.3,5.5
+2024-02-17,Saturday,Samedi,7,2,Gynéco-Obstétrique,46,9,13,39,7,84.8,4.0
+2024-02-17,Saturday,Samedi,7,2,Médecine,732,99,71,685,47,93.6,6.5
+2024-02-17,Saturday,Samedi,7,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,69,17,80.2,25.6
+2024-02-17,Saturday,Samedi,7,2,Soins de suite et réadaptation,75,2,2,66,9,88.0,36.9
+2024-02-18,Sunday,Dimanche,7,2,Chirurgie,390,44,47,271,119,69.5,5.5
+2024-02-18,Sunday,Dimanche,7,2,Gynéco-Obstétrique,46,7,8,38,8,82.6,4.0
+2024-02-18,Sunday,Dimanche,7,2,Médecine,732,110,110,685,47,93.6,6.5
+2024-02-18,Sunday,Dimanche,7,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,69,17,80.2,25.6
+2024-02-18,Sunday,Dimanche,7,2,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-02-19,Monday,Lundi,8,2,Chirurgie,390,38,40,269,121,69.0,5.5
+2024-02-19,Monday,Lundi,8,2,Gynéco-Obstétrique,46,10,10,38,8,82.6,4.0
+2024-02-19,Monday,Lundi,8,2,Médecine,732,105,100,690,42,94.3,6.5
+2024-02-19,Monday,Lundi,8,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,3,67,19,77.9,25.6
+2024-02-19,Monday,Lundi,8,2,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-02-20,Tuesday,Mardi,8,2,Chirurgie,390,40,41,268,122,68.7,5.5
+2024-02-20,Tuesday,Mardi,8,2,Gynéco-Obstétrique,46,9,9,38,8,82.6,4.0
+2024-02-20,Tuesday,Mardi,8,2,Médecine,732,83,97,676,56,92.3,6.5
+2024-02-20,Tuesday,Mardi,8,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-02-20,Tuesday,Mardi,8,2,Soins de suite et réadaptation,75,1,2,65,10,86.7,36.9
+2024-02-21,Wednesday,Mercredi,8,2,Chirurgie,390,47,51,264,126,67.7,5.5
+2024-02-21,Wednesday,Mercredi,8,2,Gynéco-Obstétrique,46,7,8,37,9,80.4,4.0
+2024-02-21,Wednesday,Mercredi,8,2,Médecine,732,100,87,689,43,94.1,6.5
+2024-02-21,Wednesday,Mercredi,8,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-02-21,Wednesday,Mercredi,8,2,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-02-22,Thursday,Jeudi,8,2,Chirurgie,390,58,38,284,106,72.8,5.5
+2024-02-22,Thursday,Jeudi,8,2,Gynéco-Obstétrique,46,11,7,41,5,89.1,4.0
+2024-02-22,Thursday,Jeudi,8,2,Médecine,732,102,114,677,55,92.5,6.5
+2024-02-22,Thursday,Jeudi,8,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,66,20,76.7,25.6
+2024-02-22,Thursday,Jeudi,8,2,Soins de suite et réadaptation,75,2,1,66,9,88.0,36.9
+2024-02-23,Friday,Vendredi,8,2,Chirurgie,390,54,49,289,101,74.1,5.5
+2024-02-23,Friday,Vendredi,8,2,Gynéco-Obstétrique,46,10,11,40,6,87.0,4.0
+2024-02-23,Friday,Vendredi,8,2,Médecine,732,135,107,705,27,96.3,6.5
+2024-02-23,Friday,Vendredi,8,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,67,19,77.9,25.6
+2024-02-23,Friday,Vendredi,8,2,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-02-24,Saturday,Samedi,8,2,Chirurgie,390,47,59,277,113,71.0,5.5
+2024-02-24,Saturday,Samedi,8,2,Gynéco-Obstétrique,46,9,10,39,7,84.8,4.0
+2024-02-24,Saturday,Samedi,8,2,Médecine,732,109,106,708,24,96.7,6.5
+2024-02-24,Saturday,Samedi,8,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,68,18,79.1,25.6
+2024-02-24,Saturday,Samedi,8,2,Soins de suite et réadaptation,75,2,2,66,9,88.0,36.9
+2024-02-25,Sunday,Dimanche,8,2,Chirurgie,390,39,54,262,128,67.2,5.5
+2024-02-25,Sunday,Dimanche,8,2,Gynéco-Obstétrique,46,8,9,38,8,82.6,4.0
+2024-02-25,Sunday,Dimanche,8,2,Médecine,732,75,108,675,57,92.2,6.5
+2024-02-25,Sunday,Dimanche,8,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-02-25,Sunday,Dimanche,8,2,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-02-26,Monday,Lundi,9,2,Chirurgie,390,48,52,258,132,66.2,5.5
+2024-02-26,Monday,Lundi,9,2,Gynéco-Obstétrique,46,11,9,40,6,87.0,4.0
+2024-02-26,Monday,Lundi,9,2,Médecine,732,106,145,636,96,86.9,6.5
+2024-02-26,Monday,Lundi,9,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,3,66,20,76.7,25.6
+2024-02-26,Monday,Lundi,9,2,Soins de suite et réadaptation,75,1,2,65,10,86.7,36.9
+2024-02-27,Tuesday,Mardi,9,2,Chirurgie,390,49,65,242,148,62.1,5.5
+2024-02-27,Tuesday,Mardi,9,2,Gynéco-Obstétrique,46,9,10,39,7,84.8,4.0
+2024-02-27,Tuesday,Mardi,9,2,Médecine,732,102,103,635,97,86.7,6.5
+2024-02-27,Tuesday,Mardi,9,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-02-27,Tuesday,Mardi,9,2,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-02-28,Wednesday,Mercredi,9,2,Chirurgie,390,43,39,246,144,63.1,5.5
+2024-02-28,Wednesday,Mercredi,9,2,Gynéco-Obstétrique,46,11,5,45,1,97.8,4.0
+2024-02-28,Wednesday,Mercredi,9,2,Médecine,732,104,74,665,67,90.8,6.5
+2024-02-28,Wednesday,Mercredi,9,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,65,21,75.6,25.6
+2024-02-28,Wednesday,Mercredi,9,2,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-02-29,Thursday,Jeudi,9,2,Chirurgie,390,43,39,250,140,64.1,5.5
+2024-02-29,Thursday,Jeudi,9,2,Gynéco-Obstétrique,46,12,10,46,0,100.0,4.0
+2024-02-29,Thursday,Jeudi,9,2,Médecine,732,123,117,671,61,91.7,6.5
+2024-02-29,Thursday,Jeudi,9,2,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-02-29,Thursday,Jeudi,9,2,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-03-01,Friday,Vendredi,9,3,Chirurgie,390,43,56,237,153,60.8,5.5
+2024-03-01,Friday,Vendredi,9,3,Gynéco-Obstétrique,46,11,14,43,3,93.5,4.0
+2024-03-01,Friday,Vendredi,9,3,Médecine,732,118,84,705,27,96.3,6.5
+2024-03-01,Friday,Vendredi,9,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-03-01,Friday,Vendredi,9,3,Soins de suite et réadaptation,75,2,1,65,10,86.7,36.9
+2024-03-02,Saturday,Samedi,9,3,Chirurgie,390,57,38,256,134,65.6,5.5
+2024-03-02,Saturday,Samedi,9,3,Gynéco-Obstétrique,46,8,9,42,4,91.3,4.0
+2024-03-02,Saturday,Samedi,9,3,Médecine,732,127,78,732,0,100.0,6.5
+2024-03-02,Saturday,Samedi,9,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-03-02,Saturday,Samedi,9,3,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-03-03,Sunday,Dimanche,9,3,Chirurgie,390,41,50,247,143,63.3,5.5
+2024-03-03,Sunday,Dimanche,9,3,Gynéco-Obstétrique,46,9,8,43,3,93.5,4.0
+2024-03-03,Sunday,Dimanche,9,3,Médecine,732,114,157,689,43,94.1,6.5
+2024-03-03,Sunday,Dimanche,9,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-03-03,Sunday,Dimanche,9,3,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-03-04,Monday,Lundi,10,3,Chirurgie,390,43,50,240,150,61.5,5.5
+2024-03-04,Monday,Lundi,10,3,Gynéco-Obstétrique,46,13,8,46,0,100.0,4.0
+2024-03-04,Monday,Lundi,10,3,Médecine,732,89,93,685,47,93.6,6.5
+2024-03-04,Monday,Lundi,10,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,66,20,76.7,25.6
+2024-03-04,Monday,Lundi,10,3,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-03-05,Tuesday,Mardi,10,3,Chirurgie,390,49,30,259,131,66.4,5.5
+2024-03-05,Tuesday,Mardi,10,3,Gynéco-Obstétrique,46,9,11,44,2,95.7,4.0
+2024-03-05,Tuesday,Mardi,10,3,Médecine,732,107,94,698,34,95.4,6.5
+2024-03-05,Tuesday,Mardi,10,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,65,21,75.6,25.6
+2024-03-05,Tuesday,Mardi,10,3,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-03-06,Wednesday,Mercredi,10,3,Chirurgie,390,58,64,253,137,64.9,5.5
+2024-03-06,Wednesday,Mercredi,10,3,Gynéco-Obstétrique,46,8,10,42,4,91.3,4.0
+2024-03-06,Wednesday,Mercredi,10,3,Médecine,732,80,108,670,62,91.5,6.5
+2024-03-06,Wednesday,Mercredi,10,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,64,22,74.4,25.6
+2024-03-06,Wednesday,Mercredi,10,3,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-03-07,Thursday,Jeudi,10,3,Chirurgie,390,43,42,254,136,65.1,5.5
+2024-03-07,Thursday,Jeudi,10,3,Gynéco-Obstétrique,46,10,9,43,3,93.5,4.0
+2024-03-07,Thursday,Jeudi,10,3,Médecine,732,88,112,646,86,88.3,6.5
+2024-03-07,Thursday,Jeudi,10,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-03-07,Thursday,Jeudi,10,3,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-03-08,Friday,Vendredi,10,3,Chirurgie,390,49,49,254,136,65.1,5.5
+2024-03-08,Friday,Vendredi,10,3,Gynéco-Obstétrique,46,10,9,44,2,95.7,4.0
+2024-03-08,Friday,Vendredi,10,3,Médecine,732,90,130,606,126,82.8,6.5
+2024-03-08,Friday,Vendredi,10,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-03-08,Friday,Vendredi,10,3,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-03-09,Saturday,Samedi,10,3,Chirurgie,390,52,64,242,148,62.1,5.5
+2024-03-09,Saturday,Samedi,10,3,Gynéco-Obstétrique,46,8,11,41,5,89.1,4.0
+2024-03-09,Saturday,Samedi,10,3,Médecine,732,93,87,612,120,83.6,6.5
+2024-03-09,Saturday,Samedi,10,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,62,24,72.1,25.6
+2024-03-09,Saturday,Samedi,10,3,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-03-10,Sunday,Dimanche,10,3,Chirurgie,390,46,36,252,138,64.6,5.5
+2024-03-10,Sunday,Dimanche,10,3,Gynéco-Obstétrique,46,13,10,44,2,95.7,4.0
+2024-03-10,Sunday,Dimanche,10,3,Médecine,732,118,70,660,72,90.2,6.5
+2024-03-10,Sunday,Dimanche,10,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-03-10,Sunday,Dimanche,10,3,Soins de suite et réadaptation,75,2,1,64,11,85.3,36.9
+2024-03-11,Monday,Lundi,11,3,Chirurgie,390,37,39,250,140,64.1,5.5
+2024-03-11,Monday,Lundi,11,3,Gynéco-Obstétrique,46,10,12,42,4,91.3,4.0
+2024-03-11,Monday,Lundi,11,3,Médecine,732,109,128,641,91,87.6,6.5
+2024-03-11,Monday,Lundi,11,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,63,23,73.3,25.6
+2024-03-11,Monday,Lundi,11,3,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-03-12,Tuesday,Mardi,11,3,Chirurgie,390,47,61,236,154,60.5,5.5
+2024-03-12,Tuesday,Mardi,11,3,Gynéco-Obstétrique,46,8,14,36,10,78.3,4.0
+2024-03-12,Tuesday,Mardi,11,3,Médecine,732,80,102,619,113,84.6,6.5
+2024-03-12,Tuesday,Mardi,11,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,62,24,72.1,25.6
+2024-03-12,Tuesday,Mardi,11,3,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-03-13,Wednesday,Mercredi,11,3,Chirurgie,390,43,44,235,155,60.3,5.5
+2024-03-13,Wednesday,Mercredi,11,3,Gynéco-Obstétrique,46,10,11,35,11,76.1,4.0
+2024-03-13,Wednesday,Mercredi,11,3,Médecine,732,109,110,618,114,84.4,6.5
+2024-03-13,Wednesday,Mercredi,11,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-03-13,Wednesday,Mercredi,11,3,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-03-14,Thursday,Jeudi,11,3,Chirurgie,390,47,52,230,160,59.0,5.5
+2024-03-14,Thursday,Jeudi,11,3,Gynéco-Obstétrique,46,9,11,33,13,71.7,4.0
+2024-03-14,Thursday,Jeudi,11,3,Médecine,732,85,69,634,98,86.6,6.5
+2024-03-14,Thursday,Jeudi,11,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,63,23,73.3,25.6
+2024-03-14,Thursday,Jeudi,11,3,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-03-15,Friday,Vendredi,11,3,Chirurgie,390,62,37,255,135,65.4,5.5
+2024-03-15,Friday,Vendredi,11,3,Gynéco-Obstétrique,46,11,9,35,11,76.1,4.0
+2024-03-15,Friday,Vendredi,11,3,Médecine,732,113,103,644,88,88.0,6.5
+2024-03-15,Friday,Vendredi,11,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-03-15,Friday,Vendredi,11,3,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-03-16,Saturday,Samedi,11,3,Chirurgie,390,44,56,243,147,62.3,5.5
+2024-03-16,Saturday,Samedi,11,3,Gynéco-Obstétrique,46,10,8,37,9,80.4,4.0
+2024-03-16,Saturday,Samedi,11,3,Médecine,732,109,105,648,84,88.5,6.5
+2024-03-16,Saturday,Samedi,11,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,62,24,72.1,25.6
+2024-03-16,Saturday,Samedi,11,3,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-03-17,Sunday,Dimanche,11,3,Chirurgie,390,52,60,235,155,60.3,5.5
+2024-03-17,Sunday,Dimanche,11,3,Gynéco-Obstétrique,46,12,9,40,6,87.0,4.0
+2024-03-17,Sunday,Dimanche,11,3,Médecine,732,94,104,638,94,87.2,6.5
+2024-03-17,Sunday,Dimanche,11,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-03-17,Sunday,Dimanche,11,3,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-03-18,Monday,Lundi,12,3,Chirurgie,390,51,39,247,143,63.3,5.5
+2024-03-18,Monday,Lundi,12,3,Gynéco-Obstétrique,46,7,7,40,6,87.0,4.0
+2024-03-18,Monday,Lundi,12,3,Médecine,732,110,84,664,68,90.7,6.5
+2024-03-18,Monday,Lundi,12,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-03-18,Monday,Lundi,12,3,Soins de suite et réadaptation,75,2,1,64,11,85.3,36.9
+2024-03-19,Tuesday,Mardi,12,3,Chirurgie,390,51,54,244,146,62.6,5.5
+2024-03-19,Tuesday,Mardi,12,3,Gynéco-Obstétrique,46,10,10,40,6,87.0,4.0
+2024-03-19,Tuesday,Mardi,12,3,Médecine,732,135,111,688,44,94.0,6.5
+2024-03-19,Tuesday,Mardi,12,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,63,23,73.3,25.6
+2024-03-19,Tuesday,Mardi,12,3,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-03-20,Wednesday,Mercredi,12,3,Chirurgie,390,53,48,249,141,63.8,5.5
+2024-03-20,Wednesday,Mercredi,12,3,Gynéco-Obstétrique,46,10,12,38,8,82.6,4.0
+2024-03-20,Wednesday,Mercredi,12,3,Médecine,732,86,119,655,77,89.5,6.5
+2024-03-20,Wednesday,Mercredi,12,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-03-20,Wednesday,Mercredi,12,3,Soins de suite et réadaptation,75,2,1,65,10,86.7,36.9
+2024-03-21,Thursday,Jeudi,12,3,Chirurgie,390,55,55,249,141,63.8,5.5
+2024-03-21,Thursday,Jeudi,12,3,Gynéco-Obstétrique,46,7,9,36,10,78.3,4.0
+2024-03-21,Thursday,Jeudi,12,3,Médecine,732,90,116,629,103,85.9,6.5
+2024-03-21,Thursday,Jeudi,12,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,64,22,74.4,25.6
+2024-03-21,Thursday,Jeudi,12,3,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-03-22,Friday,Vendredi,12,3,Chirurgie,390,57,51,255,135,65.4,5.5
+2024-03-22,Friday,Vendredi,12,3,Gynéco-Obstétrique,46,7,10,33,13,71.7,4.0
+2024-03-22,Friday,Vendredi,12,3,Médecine,732,123,80,672,60,91.8,6.5
+2024-03-22,Friday,Vendredi,12,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-03-22,Friday,Vendredi,12,3,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-03-23,Saturday,Samedi,12,3,Chirurgie,390,46,47,254,136,65.1,5.5
+2024-03-23,Saturday,Samedi,12,3,Gynéco-Obstétrique,46,10,8,35,11,76.1,4.0
+2024-03-23,Saturday,Samedi,12,3,Médecine,732,120,111,681,51,93.0,6.5
+2024-03-23,Saturday,Samedi,12,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-03-23,Saturday,Samedi,12,3,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-03-24,Sunday,Dimanche,12,3,Chirurgie,390,56,38,272,118,69.7,5.5
+2024-03-24,Sunday,Dimanche,12,3,Gynéco-Obstétrique,46,9,10,34,12,73.9,4.0
+2024-03-24,Sunday,Dimanche,12,3,Médecine,732,118,144,655,77,89.5,6.5
+2024-03-24,Sunday,Dimanche,12,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-03-24,Sunday,Dimanche,12,3,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-03-25,Monday,Lundi,13,3,Chirurgie,390,50,45,277,113,71.0,5.5
+2024-03-25,Monday,Lundi,13,3,Gynéco-Obstétrique,46,12,9,37,9,80.4,4.0
+2024-03-25,Monday,Lundi,13,3,Médecine,732,101,85,671,61,91.7,6.5
+2024-03-25,Monday,Lundi,13,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-03-25,Monday,Lundi,13,3,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-03-26,Tuesday,Mardi,13,3,Chirurgie,390,47,63,261,129,66.9,5.5
+2024-03-26,Tuesday,Mardi,13,3,Gynéco-Obstétrique,46,10,10,37,9,80.4,4.0
+2024-03-26,Tuesday,Mardi,13,3,Médecine,732,91,86,676,56,92.3,6.5
+2024-03-26,Tuesday,Mardi,13,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-03-26,Tuesday,Mardi,13,3,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-03-27,Wednesday,Mercredi,13,3,Chirurgie,390,49,47,263,127,67.4,5.5
+2024-03-27,Wednesday,Mercredi,13,3,Gynéco-Obstétrique,46,9,10,36,10,78.3,4.0
+2024-03-27,Wednesday,Mercredi,13,3,Médecine,732,104,111,669,63,91.4,6.5
+2024-03-27,Wednesday,Mercredi,13,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-03-27,Wednesday,Mercredi,13,3,Soins de suite et réadaptation,75,1,2,62,13,82.7,36.9
+2024-03-28,Thursday,Jeudi,13,3,Chirurgie,390,37,54,246,144,63.1,5.5
+2024-03-28,Thursday,Jeudi,13,3,Gynéco-Obstétrique,46,12,10,38,8,82.6,4.0
+2024-03-28,Thursday,Jeudi,13,3,Médecine,732,109,119,659,73,90.0,6.5
+2024-03-28,Thursday,Jeudi,13,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,1,65,21,75.6,25.6
+2024-03-28,Thursday,Jeudi,13,3,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-03-29,Friday,Vendredi,13,3,Chirurgie,390,52,62,236,154,60.5,5.5
+2024-03-29,Friday,Vendredi,13,3,Gynéco-Obstétrique,46,9,10,37,9,80.4,4.0
+2024-03-29,Friday,Vendredi,13,3,Médecine,732,105,130,634,98,86.6,6.5
+2024-03-29,Friday,Vendredi,13,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,64,22,74.4,25.6
+2024-03-29,Friday,Vendredi,13,3,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-03-30,Saturday,Samedi,13,3,Chirurgie,390,45,44,237,153,60.8,5.5
+2024-03-30,Saturday,Samedi,13,3,Gynéco-Obstétrique,46,8,10,35,11,76.1,4.0
+2024-03-30,Saturday,Samedi,13,3,Médecine,732,101,136,599,133,81.8,6.5
+2024-03-30,Saturday,Samedi,13,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-03-30,Saturday,Samedi,13,3,Soins de suite et réadaptation,75,2,2,62,13,82.7,36.9
+2024-03-31,Sunday,Dimanche,13,3,Chirurgie,390,49,56,230,160,59.0,5.5
+2024-03-31,Sunday,Dimanche,13,3,Gynéco-Obstétrique,46,11,5,41,5,89.1,4.0
+2024-03-31,Sunday,Dimanche,13,3,Médecine,732,115,76,638,94,87.2,6.5
+2024-03-31,Sunday,Dimanche,13,3,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-03-31,Sunday,Dimanche,13,3,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-01,Monday,Lundi,14,4,Chirurgie,390,47,44,233,157,59.7,5.5
+2024-04-01,Monday,Lundi,14,4,Gynéco-Obstétrique,46,8,9,40,6,87.0,4.0
+2024-04-01,Monday,Lundi,14,4,Médecine,732,88,107,619,113,84.6,6.5
+2024-04-01,Monday,Lundi,14,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-04-01,Monday,Lundi,14,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-02,Tuesday,Mardi,14,4,Chirurgie,390,52,43,242,148,62.1,5.5
+2024-04-02,Tuesday,Mardi,14,4,Gynéco-Obstétrique,46,9,7,42,4,91.3,4.0
+2024-04-02,Tuesday,Mardi,14,4,Médecine,732,101,108,612,120,83.6,6.5
+2024-04-02,Tuesday,Mardi,14,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,64,22,74.4,25.6
+2024-04-02,Tuesday,Mardi,14,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-03,Wednesday,Mercredi,14,4,Chirurgie,390,44,45,241,149,61.8,5.5
+2024-04-03,Wednesday,Mercredi,14,4,Gynéco-Obstétrique,46,11,11,42,4,91.3,4.0
+2024-04-03,Wednesday,Mercredi,14,4,Médecine,732,112,92,632,100,86.3,6.5
+2024-04-03,Wednesday,Mercredi,14,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-04-03,Wednesday,Mercredi,14,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-04,Thursday,Jeudi,14,4,Chirurgie,390,55,34,262,128,67.2,5.5
+2024-04-04,Thursday,Jeudi,14,4,Gynéco-Obstétrique,46,10,8,44,2,95.7,4.0
+2024-04-04,Thursday,Jeudi,14,4,Médecine,732,92,67,657,75,89.8,6.5
+2024-04-04,Thursday,Jeudi,14,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-04-04,Thursday,Jeudi,14,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-05,Friday,Vendredi,14,4,Chirurgie,390,48,40,270,120,69.2,5.5
+2024-04-05,Friday,Vendredi,14,4,Gynéco-Obstétrique,46,12,14,42,4,91.3,4.0
+2024-04-05,Friday,Vendredi,14,4,Médecine,732,98,118,637,95,87.0,6.5
+2024-04-05,Friday,Vendredi,14,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-04-05,Friday,Vendredi,14,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-06,Saturday,Samedi,14,4,Chirurgie,390,56,34,292,98,74.9,5.5
+2024-04-06,Saturday,Samedi,14,4,Gynéco-Obstétrique,46,9,9,42,4,91.3,4.0
+2024-04-06,Saturday,Samedi,14,4,Médecine,732,108,73,672,60,91.8,6.5
+2024-04-06,Saturday,Samedi,14,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-04-06,Saturday,Samedi,14,4,Soins de suite et réadaptation,75,2,2,62,13,82.7,36.9
+2024-04-07,Sunday,Dimanche,14,4,Chirurgie,390,43,57,278,112,71.3,5.5
+2024-04-07,Sunday,Dimanche,14,4,Gynéco-Obstétrique,46,11,9,44,2,95.7,4.0
+2024-04-07,Sunday,Dimanche,14,4,Médecine,732,108,111,669,63,91.4,6.5
+2024-04-07,Sunday,Dimanche,14,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,62,24,72.1,25.6
+2024-04-07,Sunday,Dimanche,14,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-08,Monday,Lundi,15,4,Chirurgie,390,58,49,287,103,73.6,5.5
+2024-04-08,Monday,Lundi,15,4,Gynéco-Obstétrique,46,10,12,42,4,91.3,4.0
+2024-04-08,Monday,Lundi,15,4,Médecine,732,91,106,654,78,89.3,6.5
+2024-04-08,Monday,Lundi,15,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,63,23,73.3,25.6
+2024-04-08,Monday,Lundi,15,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-09,Tuesday,Mardi,15,4,Chirurgie,390,43,71,259,131,66.4,5.5
+2024-04-09,Tuesday,Mardi,15,4,Gynéco-Obstétrique,46,7,13,36,10,78.3,4.0
+2024-04-09,Tuesday,Mardi,15,4,Médecine,732,106,77,683,49,93.3,6.5
+2024-04-09,Tuesday,Mardi,15,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,62,24,72.1,25.6
+2024-04-09,Tuesday,Mardi,15,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-10,Wednesday,Mercredi,15,4,Chirurgie,390,37,28,268,122,68.7,5.5
+2024-04-10,Wednesday,Mercredi,15,4,Gynéco-Obstétrique,46,10,8,38,8,82.6,4.0
+2024-04-10,Wednesday,Mercredi,15,4,Médecine,732,111,116,678,54,92.6,6.5
+2024-04-10,Wednesday,Mercredi,15,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,63,23,73.3,25.6
+2024-04-10,Wednesday,Mercredi,15,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-11,Thursday,Jeudi,15,4,Chirurgie,390,50,43,275,115,70.5,5.5
+2024-04-11,Thursday,Jeudi,15,4,Gynéco-Obstétrique,46,10,9,39,7,84.8,4.0
+2024-04-11,Thursday,Jeudi,15,4,Médecine,732,122,126,674,58,92.1,6.5
+2024-04-11,Thursday,Jeudi,15,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-04-11,Thursday,Jeudi,15,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-12,Friday,Vendredi,15,4,Chirurgie,390,40,57,258,132,66.2,5.5
+2024-04-12,Friday,Vendredi,15,4,Gynéco-Obstétrique,46,7,12,34,12,73.9,4.0
+2024-04-12,Friday,Vendredi,15,4,Médecine,732,83,84,673,59,91.9,6.5
+2024-04-12,Friday,Vendredi,15,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-04-12,Friday,Vendredi,15,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-13,Saturday,Samedi,15,4,Chirurgie,390,49,41,266,124,68.2,5.5
+2024-04-13,Saturday,Samedi,15,4,Gynéco-Obstétrique,46,10,9,35,11,76.1,4.0
+2024-04-13,Saturday,Samedi,15,4,Médecine,732,113,114,672,60,91.8,6.5
+2024-04-13,Saturday,Samedi,15,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-04-13,Saturday,Samedi,15,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-14,Sunday,Dimanche,15,4,Chirurgie,390,38,56,248,142,63.6,5.5
+2024-04-14,Sunday,Dimanche,15,4,Gynéco-Obstétrique,46,11,6,40,6,87.0,4.0
+2024-04-14,Sunday,Dimanche,15,4,Médecine,732,113,144,641,91,87.6,6.5
+2024-04-14,Sunday,Dimanche,15,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-04-14,Sunday,Dimanche,15,4,Soins de suite et réadaptation,75,2,2,62,13,82.7,36.9
+2024-04-15,Monday,Lundi,16,4,Chirurgie,390,52,44,256,134,65.6,5.5
+2024-04-15,Monday,Lundi,16,4,Gynéco-Obstétrique,46,11,9,42,4,91.3,4.0
+2024-04-15,Monday,Lundi,16,4,Médecine,732,114,121,634,98,86.6,6.5
+2024-04-15,Monday,Lundi,16,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,64,22,74.4,25.6
+2024-04-15,Monday,Lundi,16,4,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-04-16,Tuesday,Mardi,16,4,Chirurgie,390,60,36,280,110,71.8,5.5
+2024-04-16,Tuesday,Mardi,16,4,Gynéco-Obstétrique,46,11,6,46,0,100.0,4.0
+2024-04-16,Tuesday,Mardi,16,4,Médecine,732,120,110,644,88,88.0,6.5
+2024-04-16,Tuesday,Mardi,16,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,64,22,74.4,25.6
+2024-04-16,Tuesday,Mardi,16,4,Soins de suite et réadaptation,75,2,1,63,12,84.0,36.9
+2024-04-17,Wednesday,Mercredi,16,4,Chirurgie,390,36,43,273,117,70.0,5.5
+2024-04-17,Wednesday,Mercredi,16,4,Gynéco-Obstétrique,46,10,10,46,0,100.0,4.0
+2024-04-17,Wednesday,Mercredi,16,4,Médecine,732,100,114,630,102,86.1,6.5
+2024-04-17,Wednesday,Mercredi,16,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-04-17,Wednesday,Mercredi,16,4,Soins de suite et réadaptation,75,2,2,63,12,84.0,36.9
+2024-04-18,Thursday,Jeudi,16,4,Chirurgie,390,47,52,268,122,68.7,5.5
+2024-04-18,Thursday,Jeudi,16,4,Gynéco-Obstétrique,46,11,12,45,1,97.8,4.0
+2024-04-18,Thursday,Jeudi,16,4,Médecine,732,93,92,631,101,86.2,6.5
+2024-04-18,Thursday,Jeudi,16,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-04-18,Thursday,Jeudi,16,4,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-04-19,Friday,Vendredi,16,4,Chirurgie,390,45,52,261,129,66.9,5.5
+2024-04-19,Friday,Vendredi,16,4,Gynéco-Obstétrique,46,9,9,45,1,97.8,4.0
+2024-04-19,Friday,Vendredi,16,4,Médecine,732,97,98,630,102,86.1,6.5
+2024-04-19,Friday,Vendredi,16,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-04-19,Friday,Vendredi,16,4,Soins de suite et réadaptation,75,2,1,64,11,85.3,36.9
+2024-04-20,Saturday,Samedi,16,4,Chirurgie,390,38,61,238,152,61.0,5.5
+2024-04-20,Saturday,Samedi,16,4,Gynéco-Obstétrique,46,10,9,46,0,100.0,4.0
+2024-04-20,Saturday,Samedi,16,4,Médecine,732,137,60,707,25,96.6,6.5
+2024-04-20,Saturday,Samedi,16,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-04-20,Saturday,Samedi,16,4,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-04-21,Sunday,Dimanche,16,4,Chirurgie,390,47,52,233,157,59.7,5.5
+2024-04-21,Sunday,Dimanche,16,4,Gynéco-Obstétrique,46,11,10,46,0,100.0,4.0
+2024-04-21,Sunday,Dimanche,16,4,Médecine,732,116,73,732,0,100.0,6.5
+2024-04-21,Sunday,Dimanche,16,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-04-21,Sunday,Dimanche,16,4,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-04-22,Monday,Lundi,17,4,Chirurgie,390,50,46,237,153,60.8,5.5
+2024-04-22,Monday,Lundi,17,4,Gynéco-Obstétrique,46,7,10,43,3,93.5,4.0
+2024-04-22,Monday,Lundi,17,4,Médecine,732,98,137,693,39,94.7,6.5
+2024-04-22,Monday,Lundi,17,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-04-22,Monday,Lundi,17,4,Soins de suite et réadaptation,75,2,2,64,11,85.3,36.9
+2024-04-23,Tuesday,Mardi,17,4,Chirurgie,390,51,46,242,148,62.1,5.5
+2024-04-23,Tuesday,Mardi,17,4,Gynéco-Obstétrique,46,8,7,44,2,95.7,4.0
+2024-04-23,Tuesday,Mardi,17,4,Médecine,732,106,83,716,16,97.8,6.5
+2024-04-23,Tuesday,Mardi,17,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-04-23,Tuesday,Mardi,17,4,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-04-24,Wednesday,Mercredi,17,4,Chirurgie,390,52,55,239,151,61.3,5.5
+2024-04-24,Wednesday,Mercredi,17,4,Gynéco-Obstétrique,46,8,11,41,5,89.1,4.0
+2024-04-24,Wednesday,Mercredi,17,4,Médecine,732,94,125,685,47,93.6,6.5
+2024-04-24,Wednesday,Mercredi,17,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,64,22,74.4,25.6
+2024-04-24,Wednesday,Mercredi,17,4,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-04-25,Thursday,Jeudi,17,4,Chirurgie,390,49,49,239,151,61.3,5.5
+2024-04-25,Thursday,Jeudi,17,4,Gynéco-Obstétrique,46,12,10,43,3,93.5,4.0
+2024-04-25,Thursday,Jeudi,17,4,Médecine,732,93,109,669,63,91.4,6.5
+2024-04-25,Thursday,Jeudi,17,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-04-25,Thursday,Jeudi,17,4,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-04-26,Friday,Vendredi,17,4,Chirurgie,390,47,55,231,159,59.2,5.5
+2024-04-26,Friday,Vendredi,17,4,Gynéco-Obstétrique,46,9,11,41,5,89.1,4.0
+2024-04-26,Friday,Vendredi,17,4,Médecine,732,106,89,686,46,93.7,6.5
+2024-04-26,Friday,Vendredi,17,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-04-26,Friday,Vendredi,17,4,Soins de suite et réadaptation,75,2,1,65,10,86.7,36.9
+2024-04-27,Saturday,Samedi,17,4,Chirurgie,390,42,57,216,174,55.4,5.5
+2024-04-27,Saturday,Samedi,17,4,Gynéco-Obstétrique,46,9,8,42,4,91.3,4.0
+2024-04-27,Saturday,Samedi,17,4,Médecine,732,137,118,705,27,96.3,6.5
+2024-04-27,Saturday,Samedi,17,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-04-27,Saturday,Samedi,17,4,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-04-28,Sunday,Dimanche,17,4,Chirurgie,390,47,28,235,155,60.3,5.5
+2024-04-28,Sunday,Dimanche,17,4,Gynéco-Obstétrique,46,8,6,44,2,95.7,4.0
+2024-04-28,Sunday,Dimanche,17,4,Médecine,732,73,112,666,66,91.0,6.5
+2024-04-28,Sunday,Dimanche,17,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-04-28,Sunday,Dimanche,17,4,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-04-29,Monday,Lundi,18,4,Chirurgie,390,48,36,247,143,63.3,5.5
+2024-04-29,Monday,Lundi,18,4,Gynéco-Obstétrique,46,9,11,42,4,91.3,4.0
+2024-04-29,Monday,Lundi,18,4,Médecine,732,95,119,642,90,87.7,6.5
+2024-04-29,Monday,Lundi,18,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,62,24,72.1,25.6
+2024-04-29,Monday,Lundi,18,4,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-04-30,Tuesday,Mardi,18,4,Chirurgie,390,53,39,261,129,66.9,5.5
+2024-04-30,Tuesday,Mardi,18,4,Gynéco-Obstétrique,46,10,9,43,3,93.5,4.0
+2024-04-30,Tuesday,Mardi,18,4,Médecine,732,92,96,638,94,87.2,6.5
+2024-04-30,Tuesday,Mardi,18,4,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-04-30,Tuesday,Mardi,18,4,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-05-01,Wednesday,Mercredi,18,5,Chirurgie,390,44,29,276,114,70.8,5.5
+2024-05-01,Wednesday,Mercredi,18,5,Gynéco-Obstétrique,46,8,12,39,7,84.8,4.0
+2024-05-01,Wednesday,Mercredi,18,5,Médecine,732,113,115,636,96,86.9,6.5
+2024-05-01,Wednesday,Mercredi,18,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,61,25,70.9,25.6
+2024-05-01,Wednesday,Mercredi,18,5,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-05-02,Thursday,Jeudi,18,5,Chirurgie,390,44,30,290,100,74.4,5.5
+2024-05-02,Thursday,Jeudi,18,5,Gynéco-Obstétrique,46,8,11,36,10,78.3,4.0
+2024-05-02,Thursday,Jeudi,18,5,Médecine,732,86,91,631,101,86.2,6.5
+2024-05-02,Thursday,Jeudi,18,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,62,24,72.1,25.6
+2024-05-02,Thursday,Jeudi,18,5,Soins de suite et réadaptation,75,2,2,64,11,85.3,36.9
+2024-05-03,Friday,Vendredi,18,5,Chirurgie,390,36,60,266,124,68.2,5.5
+2024-05-03,Friday,Vendredi,18,5,Gynéco-Obstétrique,46,8,7,37,9,80.4,4.0
+2024-05-03,Friday,Vendredi,18,5,Médecine,732,97,84,644,88,88.0,6.5
+2024-05-03,Friday,Vendredi,18,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,63,23,73.3,25.6
+2024-05-03,Friday,Vendredi,18,5,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-05-04,Saturday,Samedi,18,5,Chirurgie,390,53,52,267,123,68.5,5.5
+2024-05-04,Saturday,Samedi,18,5,Gynéco-Obstétrique,46,8,8,37,9,80.4,4.0
+2024-05-04,Saturday,Samedi,18,5,Médecine,732,133,107,670,62,91.5,6.5
+2024-05-04,Saturday,Samedi,18,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,62,24,72.1,25.6
+2024-05-04,Saturday,Samedi,18,5,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-05-05,Sunday,Dimanche,18,5,Chirurgie,390,40,48,259,131,66.4,5.5
+2024-05-05,Sunday,Dimanche,18,5,Gynéco-Obstétrique,46,11,10,38,8,82.6,4.0
+2024-05-05,Sunday,Dimanche,18,5,Médecine,732,85,121,634,98,86.6,6.5
+2024-05-05,Sunday,Dimanche,18,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-05,Sunday,Dimanche,18,5,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-05-06,Monday,Lundi,19,5,Chirurgie,390,47,36,270,120,69.2,5.5
+2024-05-06,Monday,Lundi,19,5,Gynéco-Obstétrique,46,11,10,39,7,84.8,4.0
+2024-05-06,Monday,Lundi,19,5,Médecine,732,137,117,654,78,89.3,6.5
+2024-05-06,Monday,Lundi,19,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-06,Monday,Lundi,19,5,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-05-07,Tuesday,Mardi,19,5,Chirurgie,390,58,57,271,119,69.5,5.5
+2024-05-07,Tuesday,Mardi,19,5,Gynéco-Obstétrique,46,8,9,38,8,82.6,4.0
+2024-05-07,Tuesday,Mardi,19,5,Médecine,732,81,90,645,87,88.1,6.5
+2024-05-07,Tuesday,Mardi,19,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-07,Tuesday,Mardi,19,5,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-05-08,Wednesday,Mercredi,19,5,Chirurgie,390,46,49,268,122,68.7,5.5
+2024-05-08,Wednesday,Mercredi,19,5,Gynéco-Obstétrique,46,9,12,35,11,76.1,4.0
+2024-05-08,Wednesday,Mercredi,19,5,Médecine,732,125,85,685,47,93.6,6.5
+2024-05-08,Wednesday,Mercredi,19,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-08,Wednesday,Mercredi,19,5,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-05-09,Thursday,Jeudi,19,5,Chirurgie,390,49,29,288,102,73.8,5.5
+2024-05-09,Thursday,Jeudi,19,5,Gynéco-Obstétrique,46,8,10,33,13,71.7,4.0
+2024-05-09,Thursday,Jeudi,19,5,Médecine,732,112,121,676,56,92.3,6.5
+2024-05-09,Thursday,Jeudi,19,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-09,Thursday,Jeudi,19,5,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-05-10,Friday,Vendredi,19,5,Chirurgie,390,45,45,288,102,73.8,5.5
+2024-05-10,Friday,Vendredi,19,5,Gynéco-Obstétrique,46,11,11,33,13,71.7,4.0
+2024-05-10,Friday,Vendredi,19,5,Médecine,732,90,102,664,68,90.7,6.5
+2024-05-10,Friday,Vendredi,19,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-10,Friday,Vendredi,19,5,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-05-11,Saturday,Samedi,19,5,Chirurgie,390,40,49,279,111,71.5,5.5
+2024-05-11,Saturday,Samedi,19,5,Gynéco-Obstétrique,46,9,9,33,13,71.7,4.0
+2024-05-11,Saturday,Samedi,19,5,Médecine,732,73,81,656,76,89.6,6.5
+2024-05-11,Saturday,Samedi,19,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-11,Saturday,Samedi,19,5,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-05-12,Sunday,Dimanche,19,5,Chirurgie,390,60,57,282,108,72.3,5.5
+2024-05-12,Sunday,Dimanche,19,5,Gynéco-Obstétrique,46,13,7,39,7,84.8,4.0
+2024-05-12,Sunday,Dimanche,19,5,Médecine,732,101,75,682,50,93.2,6.5
+2024-05-12,Sunday,Dimanche,19,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,61,25,70.9,25.6
+2024-05-12,Sunday,Dimanche,19,5,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-05-13,Monday,Lundi,20,5,Chirurgie,390,43,57,268,122,68.7,5.5
+2024-05-13,Monday,Lundi,20,5,Gynéco-Obstétrique,46,8,6,41,5,89.1,4.0
+2024-05-13,Monday,Lundi,20,5,Médecine,732,131,74,732,0,100.0,6.5
+2024-05-13,Monday,Lundi,20,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,61,25,70.9,25.6
+2024-05-13,Monday,Lundi,20,5,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-05-14,Tuesday,Mardi,20,5,Chirurgie,390,57,57,268,122,68.7,5.5
+2024-05-14,Tuesday,Mardi,20,5,Gynéco-Obstétrique,46,11,6,46,0,100.0,4.0
+2024-05-14,Tuesday,Mardi,20,5,Médecine,732,98,115,715,17,97.7,6.5
+2024-05-14,Tuesday,Mardi,20,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,61,25,70.9,25.6
+2024-05-14,Tuesday,Mardi,20,5,Soins de suite et réadaptation,75,2,2,63,12,84.0,36.9
+2024-05-15,Wednesday,Mercredi,20,5,Chirurgie,390,48,42,274,116,70.3,5.5
+2024-05-15,Wednesday,Mercredi,20,5,Gynéco-Obstétrique,46,9,12,43,3,93.5,4.0
+2024-05-15,Wednesday,Mercredi,20,5,Médecine,732,128,78,732,0,100.0,6.5
+2024-05-15,Wednesday,Mercredi,20,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,62,24,72.1,25.6
+2024-05-15,Wednesday,Mercredi,20,5,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-05-16,Thursday,Jeudi,20,5,Chirurgie,390,52,53,273,117,70.0,5.5
+2024-05-16,Thursday,Jeudi,20,5,Gynéco-Obstétrique,46,10,11,42,4,91.3,4.0
+2024-05-16,Thursday,Jeudi,20,5,Médecine,732,123,112,732,0,100.0,6.5
+2024-05-16,Thursday,Jeudi,20,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,63,23,73.3,25.6
+2024-05-16,Thursday,Jeudi,20,5,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-05-17,Friday,Vendredi,20,5,Chirurgie,390,54,55,272,118,69.7,5.5
+2024-05-17,Friday,Vendredi,20,5,Gynéco-Obstétrique,46,10,13,39,7,84.8,4.0
+2024-05-17,Friday,Vendredi,20,5,Médecine,732,89,123,698,34,95.4,6.5
+2024-05-17,Friday,Vendredi,20,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,62,24,72.1,25.6
+2024-05-17,Friday,Vendredi,20,5,Soins de suite et réadaptation,75,2,2,63,12,84.0,36.9
+2024-05-18,Saturday,Samedi,20,5,Chirurgie,390,55,44,283,107,72.6,5.5
+2024-05-18,Saturday,Samedi,20,5,Gynéco-Obstétrique,46,8,8,39,7,84.8,4.0
+2024-05-18,Saturday,Samedi,20,5,Médecine,732,108,94,712,20,97.3,6.5
+2024-05-18,Saturday,Samedi,20,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-18,Saturday,Samedi,20,5,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-05-19,Sunday,Dimanche,20,5,Chirurgie,390,57,53,287,103,73.6,5.5
+2024-05-19,Sunday,Dimanche,20,5,Gynéco-Obstétrique,46,9,11,37,9,80.4,4.0
+2024-05-19,Sunday,Dimanche,20,5,Médecine,732,106,101,717,15,98.0,6.5
+2024-05-19,Sunday,Dimanche,20,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-19,Sunday,Dimanche,20,5,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-05-20,Monday,Lundi,21,5,Chirurgie,390,62,44,305,85,78.2,5.5
+2024-05-20,Monday,Lundi,21,5,Gynéco-Obstétrique,46,11,10,38,8,82.6,4.0
+2024-05-20,Monday,Lundi,21,5,Médecine,732,107,124,700,32,95.6,6.5
+2024-05-20,Monday,Lundi,21,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-20,Monday,Lundi,21,5,Soins de suite et réadaptation,75,1,2,62,13,82.7,36.9
+2024-05-21,Tuesday,Mardi,21,5,Chirurgie,390,60,57,308,82,79.0,5.5
+2024-05-21,Tuesday,Mardi,21,5,Gynéco-Obstétrique,46,12,7,43,3,93.5,4.0
+2024-05-21,Tuesday,Mardi,21,5,Médecine,732,130,81,732,0,100.0,6.5
+2024-05-21,Tuesday,Mardi,21,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-21,Tuesday,Mardi,21,5,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-05-22,Wednesday,Mercredi,21,5,Chirurgie,390,43,50,301,89,77.2,5.5
+2024-05-22,Wednesday,Mercredi,21,5,Gynéco-Obstétrique,46,13,14,42,4,91.3,4.0
+2024-05-22,Wednesday,Mercredi,21,5,Médecine,732,137,68,732,0,100.0,6.5
+2024-05-22,Wednesday,Mercredi,21,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-05-22,Wednesday,Mercredi,21,5,Soins de suite et réadaptation,75,1,2,61,14,81.3,36.9
+2024-05-23,Thursday,Jeudi,21,5,Chirurgie,390,45,59,287,103,73.6,5.5
+2024-05-23,Thursday,Jeudi,21,5,Gynéco-Obstétrique,46,11,14,39,7,84.8,4.0
+2024-05-23,Thursday,Jeudi,21,5,Médecine,732,103,125,710,22,97.0,6.5
+2024-05-23,Thursday,Jeudi,21,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,61,25,70.9,25.6
+2024-05-23,Thursday,Jeudi,21,5,Soins de suite et réadaptation,75,2,1,62,13,82.7,36.9
+2024-05-24,Friday,Vendredi,21,5,Chirurgie,390,51,46,292,98,74.9,5.5
+2024-05-24,Friday,Vendredi,21,5,Gynéco-Obstétrique,46,7,8,38,8,82.6,4.0
+2024-05-24,Friday,Vendredi,21,5,Médecine,732,109,95,724,8,98.9,6.5
+2024-05-24,Friday,Vendredi,21,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,62,24,72.1,25.6
+2024-05-24,Friday,Vendredi,21,5,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-05-25,Saturday,Samedi,21,5,Chirurgie,390,47,74,265,125,67.9,5.5
+2024-05-25,Saturday,Samedi,21,5,Gynéco-Obstétrique,46,9,10,37,9,80.4,4.0
+2024-05-25,Saturday,Samedi,21,5,Médecine,732,102,100,726,6,99.2,6.5
+2024-05-25,Saturday,Samedi,21,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,61,25,70.9,25.6
+2024-05-25,Saturday,Samedi,21,5,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-05-26,Sunday,Dimanche,21,5,Chirurgie,390,60,52,273,117,70.0,5.5
+2024-05-26,Sunday,Dimanche,21,5,Gynéco-Obstétrique,46,8,10,35,11,76.1,4.0
+2024-05-26,Sunday,Dimanche,21,5,Médecine,732,96,130,692,40,94.5,6.5
+2024-05-26,Sunday,Dimanche,21,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,61,25,70.9,25.6
+2024-05-26,Sunday,Dimanche,21,5,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-05-27,Monday,Lundi,22,5,Chirurgie,390,47,50,270,120,69.2,5.5
+2024-05-27,Monday,Lundi,22,5,Gynéco-Obstétrique,46,12,9,38,8,82.6,4.0
+2024-05-27,Monday,Lundi,22,5,Médecine,732,111,91,712,20,97.3,6.5
+2024-05-27,Monday,Lundi,22,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,61,25,70.9,25.6
+2024-05-27,Monday,Lundi,22,5,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-05-28,Tuesday,Mardi,22,5,Chirurgie,390,52,39,283,107,72.6,5.5
+2024-05-28,Tuesday,Mardi,22,5,Gynéco-Obstétrique,46,10,7,41,5,89.1,4.0
+2024-05-28,Tuesday,Mardi,22,5,Médecine,732,119,116,715,17,97.7,6.5
+2024-05-28,Tuesday,Mardi,22,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,62,24,72.1,25.6
+2024-05-28,Tuesday,Mardi,22,5,Soins de suite et réadaptation,75,1,2,61,14,81.3,36.9
+2024-05-29,Wednesday,Mercredi,22,5,Chirurgie,390,45,34,294,96,75.4,5.5
+2024-05-29,Wednesday,Mercredi,22,5,Gynéco-Obstétrique,46,9,12,38,8,82.6,4.0
+2024-05-29,Wednesday,Mercredi,22,5,Médecine,732,118,123,710,22,97.0,6.5
+2024-05-29,Wednesday,Mercredi,22,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,63,23,73.3,25.6
+2024-05-29,Wednesday,Mercredi,22,5,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-05-30,Thursday,Jeudi,22,5,Chirurgie,390,50,60,284,106,72.8,5.5
+2024-05-30,Thursday,Jeudi,22,5,Gynéco-Obstétrique,46,11,9,40,6,87.0,4.0
+2024-05-30,Thursday,Jeudi,22,5,Médecine,732,92,96,706,26,96.4,6.5
+2024-05-30,Thursday,Jeudi,22,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-05-30,Thursday,Jeudi,22,5,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-05-31,Friday,Vendredi,22,5,Chirurgie,390,44,67,261,129,66.9,5.5
+2024-05-31,Friday,Vendredi,22,5,Gynéco-Obstétrique,46,9,6,43,3,93.5,4.0
+2024-05-31,Friday,Vendredi,22,5,Médecine,732,117,121,702,30,95.9,6.5
+2024-05-31,Friday,Vendredi,22,5,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,64,22,74.4,25.6
+2024-05-31,Friday,Vendredi,22,5,Soins de suite et réadaptation,75,2,1,62,13,82.7,36.9
+2024-06-01,Saturday,Samedi,22,6,Chirurgie,390,38,33,266,124,68.2,5.5
+2024-06-01,Saturday,Samedi,22,6,Gynéco-Obstétrique,46,8,14,37,9,80.4,4.0
+2024-06-01,Saturday,Samedi,22,6,Médecine,732,105,110,697,35,95.2,6.5
+2024-06-01,Saturday,Samedi,22,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-06-01,Saturday,Samedi,22,6,Soins de suite et réadaptation,75,1,2,61,14,81.3,36.9
+2024-06-02,Sunday,Dimanche,22,6,Chirurgie,390,49,58,257,133,65.9,5.5
+2024-06-02,Sunday,Dimanche,22,6,Gynéco-Obstétrique,46,8,9,36,10,78.3,4.0
+2024-06-02,Sunday,Dimanche,22,6,Médecine,732,125,94,728,4,99.5,6.5
+2024-06-02,Sunday,Dimanche,22,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-06-02,Sunday,Dimanche,22,6,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-06-03,Monday,Lundi,23,6,Chirurgie,390,59,42,274,116,70.3,5.5
+2024-06-03,Monday,Lundi,23,6,Gynéco-Obstétrique,46,11,6,41,5,89.1,4.0
+2024-06-03,Monday,Lundi,23,6,Médecine,732,114,107,732,0,100.0,6.5
+2024-06-03,Monday,Lundi,23,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-06-03,Monday,Lundi,23,6,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-06-04,Tuesday,Mardi,23,6,Chirurgie,390,55,49,280,110,71.8,5.5
+2024-06-04,Tuesday,Mardi,23,6,Gynéco-Obstétrique,46,10,12,39,7,84.8,4.0
+2024-06-04,Tuesday,Mardi,23,6,Médecine,732,102,137,697,35,95.2,6.5
+2024-06-04,Tuesday,Mardi,23,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,64,22,74.4,25.6
+2024-06-04,Tuesday,Mardi,23,6,Soins de suite et réadaptation,75,2,2,61,14,81.3,36.9
+2024-06-05,Wednesday,Mercredi,23,6,Chirurgie,390,46,59,267,123,68.5,5.5
+2024-06-05,Wednesday,Mercredi,23,6,Gynéco-Obstétrique,46,10,13,36,10,78.3,4.0
+2024-06-05,Wednesday,Mercredi,23,6,Médecine,732,118,124,691,41,94.4,6.5
+2024-06-05,Wednesday,Mercredi,23,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-06-05,Wednesday,Mercredi,23,6,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-06-06,Thursday,Jeudi,23,6,Chirurgie,390,52,33,286,104,73.3,5.5
+2024-06-06,Thursday,Jeudi,23,6,Gynéco-Obstétrique,46,7,10,33,13,71.7,4.0
+2024-06-06,Thursday,Jeudi,23,6,Médecine,732,126,106,711,21,97.1,6.5
+2024-06-06,Thursday,Jeudi,23,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-06-06,Thursday,Jeudi,23,6,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-06-07,Friday,Vendredi,23,6,Chirurgie,390,58,66,278,112,71.3,5.5
+2024-06-07,Friday,Vendredi,23,6,Gynéco-Obstétrique,46,10,9,34,12,73.9,4.0
+2024-06-07,Friday,Vendredi,23,6,Médecine,732,116,102,725,7,99.0,6.5
+2024-06-07,Friday,Vendredi,23,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-06-07,Friday,Vendredi,23,6,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-06-08,Saturday,Samedi,23,6,Chirurgie,390,43,54,267,123,68.5,5.5
+2024-06-08,Saturday,Samedi,23,6,Gynéco-Obstétrique,46,11,7,38,8,82.6,4.0
+2024-06-08,Saturday,Samedi,23,6,Médecine,732,110,108,727,5,99.3,6.5
+2024-06-08,Saturday,Samedi,23,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-06-08,Saturday,Samedi,23,6,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-06-09,Sunday,Dimanche,23,6,Chirurgie,390,51,51,267,123,68.5,5.5
+2024-06-09,Sunday,Dimanche,23,6,Gynéco-Obstétrique,46,10,5,43,3,93.5,4.0
+2024-06-09,Sunday,Dimanche,23,6,Médecine,732,107,125,709,23,96.9,6.5
+2024-06-09,Sunday,Dimanche,23,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,65,21,75.6,25.6
+2024-06-09,Sunday,Dimanche,23,6,Soins de suite et réadaptation,75,1,0,62,13,82.7,36.9
+2024-06-10,Monday,Lundi,24,6,Chirurgie,390,43,42,268,122,68.7,5.5
+2024-06-10,Monday,Lundi,24,6,Gynéco-Obstétrique,46,11,11,43,3,93.5,4.0
+2024-06-10,Monday,Lundi,24,6,Médecine,732,92,152,649,83,88.7,6.5
+2024-06-10,Monday,Lundi,24,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-06-10,Monday,Lundi,24,6,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-06-11,Tuesday,Mardi,24,6,Chirurgie,390,47,60,255,135,65.4,5.5
+2024-06-11,Tuesday,Mardi,24,6,Gynéco-Obstétrique,46,11,13,41,5,89.1,4.0
+2024-06-11,Tuesday,Mardi,24,6,Médecine,732,89,75,663,69,90.6,6.5
+2024-06-11,Tuesday,Mardi,24,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,64,22,74.4,25.6
+2024-06-11,Tuesday,Mardi,24,6,Soins de suite et réadaptation,75,1,2,61,14,81.3,36.9
+2024-06-12,Wednesday,Mercredi,24,6,Chirurgie,390,51,42,264,126,67.7,5.5
+2024-06-12,Wednesday,Mercredi,24,6,Gynéco-Obstétrique,46,10,10,41,5,89.1,4.0
+2024-06-12,Wednesday,Mercredi,24,6,Médecine,732,123,118,668,64,91.3,6.5
+2024-06-12,Wednesday,Mercredi,24,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,63,23,73.3,25.6
+2024-06-12,Wednesday,Mercredi,24,6,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-06-13,Thursday,Jeudi,24,6,Chirurgie,390,53,28,289,101,74.1,5.5
+2024-06-13,Thursday,Jeudi,24,6,Gynéco-Obstétrique,46,9,8,42,4,91.3,4.0
+2024-06-13,Thursday,Jeudi,24,6,Médecine,732,115,115,668,64,91.3,6.5
+2024-06-13,Thursday,Jeudi,24,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-06-13,Thursday,Jeudi,24,6,Soins de suite et réadaptation,75,2,1,62,13,82.7,36.9
+2024-06-14,Friday,Vendredi,24,6,Chirurgie,390,55,34,310,80,79.5,5.5
+2024-06-14,Friday,Vendredi,24,6,Gynéco-Obstétrique,46,12,13,41,5,89.1,4.0
+2024-06-14,Friday,Vendredi,24,6,Médecine,732,105,84,689,43,94.1,6.5
+2024-06-14,Friday,Vendredi,24,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-06-14,Friday,Vendredi,24,6,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-06-15,Saturday,Samedi,24,6,Chirurgie,390,45,43,312,78,80.0,5.5
+2024-06-15,Saturday,Samedi,24,6,Gynéco-Obstétrique,46,10,10,41,5,89.1,4.0
+2024-06-15,Saturday,Samedi,24,6,Médecine,732,106,91,704,28,96.2,6.5
+2024-06-15,Saturday,Samedi,24,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-06-15,Saturday,Samedi,24,6,Soins de suite et réadaptation,75,2,1,63,12,84.0,36.9
+2024-06-16,Sunday,Dimanche,24,6,Chirurgie,390,38,69,281,109,72.1,5.5
+2024-06-16,Sunday,Dimanche,24,6,Gynéco-Obstétrique,46,8,12,37,9,80.4,4.0
+2024-06-16,Sunday,Dimanche,24,6,Médecine,732,120,105,719,13,98.2,6.5
+2024-06-16,Sunday,Dimanche,24,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,64,22,74.4,25.6
+2024-06-16,Sunday,Dimanche,24,6,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-06-17,Monday,Lundi,25,6,Chirurgie,390,44,54,271,119,69.5,5.5
+2024-06-17,Monday,Lundi,25,6,Gynéco-Obstétrique,46,11,12,36,10,78.3,4.0
+2024-06-17,Monday,Lundi,25,6,Médecine,732,92,103,708,24,96.7,6.5
+2024-06-17,Monday,Lundi,25,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,65,21,75.6,25.6
+2024-06-17,Monday,Lundi,25,6,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-06-18,Tuesday,Mardi,25,6,Chirurgie,390,47,53,265,125,67.9,5.5
+2024-06-18,Tuesday,Mardi,25,6,Gynéco-Obstétrique,46,9,8,37,9,80.4,4.0
+2024-06-18,Tuesday,Mardi,25,6,Médecine,732,112,96,724,8,98.9,6.5
+2024-06-18,Tuesday,Mardi,25,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,66,20,76.7,25.6
+2024-06-18,Tuesday,Mardi,25,6,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-06-19,Wednesday,Mercredi,25,6,Chirurgie,390,48,35,278,112,71.3,5.5
+2024-06-19,Wednesday,Mercredi,25,6,Gynéco-Obstétrique,46,10,10,37,9,80.4,4.0
+2024-06-19,Wednesday,Mercredi,25,6,Médecine,732,92,116,700,32,95.6,6.5
+2024-06-19,Wednesday,Mercredi,25,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,1,66,20,76.7,25.6
+2024-06-19,Wednesday,Mercredi,25,6,Soins de suite et réadaptation,75,2,2,63,12,84.0,36.9
+2024-06-20,Thursday,Jeudi,25,6,Chirurgie,390,54,45,287,103,73.6,5.5
+2024-06-20,Thursday,Jeudi,25,6,Gynéco-Obstétrique,46,10,7,40,6,87.0,4.0
+2024-06-20,Thursday,Jeudi,25,6,Médecine,732,109,96,713,19,97.4,6.5
+2024-06-20,Thursday,Jeudi,25,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-06-20,Thursday,Jeudi,25,6,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-06-21,Friday,Vendredi,25,6,Chirurgie,390,36,47,276,114,70.8,5.5
+2024-06-21,Friday,Vendredi,25,6,Gynéco-Obstétrique,46,11,11,40,6,87.0,4.0
+2024-06-21,Friday,Vendredi,25,6,Médecine,732,98,114,697,35,95.2,6.5
+2024-06-21,Friday,Vendredi,25,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,3,64,22,74.4,25.6
+2024-06-21,Friday,Vendredi,25,6,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-06-22,Saturday,Samedi,25,6,Chirurgie,390,58,58,276,114,70.8,5.5
+2024-06-22,Saturday,Samedi,25,6,Gynéco-Obstétrique,46,8,12,36,10,78.3,4.0
+2024-06-22,Saturday,Samedi,25,6,Médecine,732,82,77,702,30,95.9,6.5
+2024-06-22,Saturday,Samedi,25,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-06-22,Saturday,Samedi,25,6,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-06-23,Sunday,Dimanche,25,6,Chirurgie,390,45,46,275,115,70.5,5.5
+2024-06-23,Sunday,Dimanche,25,6,Gynéco-Obstétrique,46,12,9,39,7,84.8,4.0
+2024-06-23,Sunday,Dimanche,25,6,Médecine,732,94,103,693,39,94.7,6.5
+2024-06-23,Sunday,Dimanche,25,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,65,21,75.6,25.6
+2024-06-23,Sunday,Dimanche,25,6,Soins de suite et réadaptation,75,2,1,64,11,85.3,36.9
+2024-06-24,Monday,Lundi,26,6,Chirurgie,390,45,70,250,140,64.1,5.5
+2024-06-24,Monday,Lundi,26,6,Gynéco-Obstétrique,46,10,10,39,7,84.8,4.0
+2024-06-24,Monday,Lundi,26,6,Médecine,732,110,138,665,67,90.8,6.5
+2024-06-24,Monday,Lundi,26,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-06-24,Monday,Lundi,26,6,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-06-25,Tuesday,Mardi,26,6,Chirurgie,390,50,49,251,139,64.4,5.5
+2024-06-25,Tuesday,Mardi,26,6,Gynéco-Obstétrique,46,9,9,39,7,84.8,4.0
+2024-06-25,Tuesday,Mardi,26,6,Médecine,732,119,99,685,47,93.6,6.5
+2024-06-25,Tuesday,Mardi,26,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,64,22,74.4,25.6
+2024-06-25,Tuesday,Mardi,26,6,Soins de suite et réadaptation,75,2,2,64,11,85.3,36.9
+2024-06-26,Wednesday,Mercredi,26,6,Chirurgie,390,55,47,259,131,66.4,5.5
+2024-06-26,Wednesday,Mercredi,26,6,Gynéco-Obstétrique,46,7,11,35,11,76.1,4.0
+2024-06-26,Wednesday,Mercredi,26,6,Médecine,732,105,84,706,26,96.4,6.5
+2024-06-26,Wednesday,Mercredi,26,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-06-26,Wednesday,Mercredi,26,6,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-06-27,Thursday,Jeudi,26,6,Chirurgie,390,45,45,259,131,66.4,5.5
+2024-06-27,Thursday,Jeudi,26,6,Gynéco-Obstétrique,46,7,11,31,15,67.4,4.0
+2024-06-27,Thursday,Jeudi,26,6,Médecine,732,105,102,709,23,96.9,6.5
+2024-06-27,Thursday,Jeudi,26,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-06-27,Thursday,Jeudi,26,6,Soins de suite et réadaptation,75,2,1,65,10,86.7,36.9
+2024-06-28,Friday,Vendredi,26,6,Chirurgie,390,47,46,260,130,66.7,5.5
+2024-06-28,Friday,Vendredi,26,6,Gynéco-Obstétrique,46,9,7,33,13,71.7,4.0
+2024-06-28,Friday,Vendredi,26,6,Médecine,732,110,91,728,4,99.5,6.5
+2024-06-28,Friday,Vendredi,26,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-06-28,Friday,Vendredi,26,6,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-06-29,Saturday,Samedi,26,6,Chirurgie,390,52,47,265,125,67.9,5.5
+2024-06-29,Saturday,Samedi,26,6,Gynéco-Obstétrique,46,9,7,35,11,76.1,4.0
+2024-06-29,Saturday,Samedi,26,6,Médecine,732,113,146,695,37,94.9,6.5
+2024-06-29,Saturday,Samedi,26,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-06-29,Saturday,Samedi,26,6,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-06-30,Sunday,Dimanche,26,6,Chirurgie,390,52,47,270,120,69.2,5.5
+2024-06-30,Sunday,Dimanche,26,6,Gynéco-Obstétrique,46,12,5,42,4,91.3,4.0
+2024-06-30,Sunday,Dimanche,26,6,Médecine,732,103,115,683,49,93.3,6.5
+2024-06-30,Sunday,Dimanche,26,6,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-06-30,Sunday,Dimanche,26,6,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-07-01,Monday,Lundi,27,7,Chirurgie,390,48,29,289,101,74.1,5.5
+2024-07-01,Monday,Lundi,27,7,Gynéco-Obstétrique,46,12,11,43,3,93.5,4.0
+2024-07-01,Monday,Lundi,27,7,Médecine,732,116,96,703,29,96.0,6.5
+2024-07-01,Monday,Lundi,27,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-07-01,Monday,Lundi,27,7,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-07-02,Tuesday,Mardi,27,7,Chirurgie,390,54,56,287,103,73.6,5.5
+2024-07-02,Tuesday,Mardi,27,7,Gynéco-Obstétrique,46,8,8,43,3,93.5,4.0
+2024-07-02,Tuesday,Mardi,27,7,Médecine,732,109,108,704,28,96.2,6.5
+2024-07-02,Tuesday,Mardi,27,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-07-02,Tuesday,Mardi,27,7,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-07-03,Wednesday,Mercredi,27,7,Chirurgie,390,54,31,310,80,79.5,5.5
+2024-07-03,Wednesday,Mercredi,27,7,Gynéco-Obstétrique,46,13,8,46,0,100.0,4.0
+2024-07-03,Wednesday,Mercredi,27,7,Médecine,732,107,91,720,12,98.4,6.5
+2024-07-03,Wednesday,Mercredi,27,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-07-03,Wednesday,Mercredi,27,7,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-07-04,Thursday,Jeudi,27,7,Chirurgie,390,62,54,318,72,81.5,5.5
+2024-07-04,Thursday,Jeudi,27,7,Gynéco-Obstétrique,46,8,14,40,6,87.0,4.0
+2024-07-04,Thursday,Jeudi,27,7,Médecine,732,105,121,704,28,96.2,6.5
+2024-07-04,Thursday,Jeudi,27,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-07-04,Thursday,Jeudi,27,7,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-07-05,Friday,Vendredi,27,7,Chirurgie,390,55,45,328,62,84.1,5.5
+2024-07-05,Friday,Vendredi,27,7,Gynéco-Obstétrique,46,10,8,42,4,91.3,4.0
+2024-07-05,Friday,Vendredi,27,7,Médecine,732,128,129,703,29,96.0,6.5
+2024-07-05,Friday,Vendredi,27,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-07-05,Friday,Vendredi,27,7,Soins de suite et réadaptation,75,2,1,65,10,86.7,36.9
+2024-07-06,Saturday,Samedi,27,7,Chirurgie,390,52,47,333,57,85.4,5.5
+2024-07-06,Saturday,Samedi,27,7,Gynéco-Obstétrique,46,10,8,44,2,95.7,4.0
+2024-07-06,Saturday,Samedi,27,7,Médecine,732,137,91,732,0,100.0,6.5
+2024-07-06,Saturday,Samedi,27,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-07-06,Saturday,Samedi,27,7,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-07-07,Sunday,Dimanche,27,7,Chirurgie,390,43,83,293,97,75.1,5.5
+2024-07-07,Sunday,Dimanche,27,7,Gynéco-Obstétrique,46,12,13,43,3,93.5,4.0
+2024-07-07,Sunday,Dimanche,27,7,Médecine,732,119,116,732,0,100.0,6.5
+2024-07-07,Sunday,Dimanche,27,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,64,22,74.4,25.6
+2024-07-07,Sunday,Dimanche,27,7,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-07-08,Monday,Lundi,28,7,Chirurgie,390,46,55,284,106,72.8,5.5
+2024-07-08,Monday,Lundi,28,7,Gynéco-Obstétrique,46,11,11,43,3,93.5,4.0
+2024-07-08,Monday,Lundi,28,7,Médecine,732,137,94,732,0,100.0,6.5
+2024-07-08,Monday,Lundi,28,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-07-08,Monday,Lundi,28,7,Soins de suite et réadaptation,75,2,1,66,9,88.0,36.9
+2024-07-09,Tuesday,Mardi,28,7,Chirurgie,390,53,56,281,109,72.1,5.5
+2024-07-09,Tuesday,Mardi,28,7,Gynéco-Obstétrique,46,13,10,46,0,100.0,4.0
+2024-07-09,Tuesday,Mardi,28,7,Médecine,732,92,99,725,7,99.0,6.5
+2024-07-09,Tuesday,Mardi,28,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,65,21,75.6,25.6
+2024-07-09,Tuesday,Mardi,28,7,Soins de suite et réadaptation,75,2,2,66,9,88.0,36.9
+2024-07-10,Wednesday,Mercredi,28,7,Chirurgie,390,48,54,275,115,70.5,5.5
+2024-07-10,Wednesday,Mercredi,28,7,Gynéco-Obstétrique,46,8,12,42,4,91.3,4.0
+2024-07-10,Wednesday,Mercredi,28,7,Médecine,732,73,99,699,33,95.5,6.5
+2024-07-10,Wednesday,Mercredi,28,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,66,20,76.7,25.6
+2024-07-10,Wednesday,Mercredi,28,7,Soins de suite et réadaptation,75,1,2,65,10,86.7,36.9
+2024-07-11,Thursday,Jeudi,28,7,Chirurgie,390,62,49,288,102,73.8,5.5
+2024-07-11,Thursday,Jeudi,28,7,Gynéco-Obstétrique,46,13,8,46,0,100.0,4.0
+2024-07-11,Thursday,Jeudi,28,7,Médecine,732,93,110,682,50,93.2,6.5
+2024-07-11,Thursday,Jeudi,28,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-07-11,Thursday,Jeudi,28,7,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-07-12,Friday,Vendredi,28,7,Chirurgie,390,49,63,274,116,70.3,5.5
+2024-07-12,Friday,Vendredi,28,7,Gynéco-Obstétrique,46,9,12,43,3,93.5,4.0
+2024-07-12,Friday,Vendredi,28,7,Médecine,732,110,144,648,84,88.5,6.5
+2024-07-12,Friday,Vendredi,28,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,65,21,75.6,25.6
+2024-07-12,Friday,Vendredi,28,7,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-07-13,Saturday,Samedi,28,7,Chirurgie,390,55,61,268,122,68.7,5.5
+2024-07-13,Saturday,Samedi,28,7,Gynéco-Obstétrique,46,10,8,45,1,97.8,4.0
+2024-07-13,Saturday,Samedi,28,7,Médecine,732,120,88,680,52,92.9,6.5
+2024-07-13,Saturday,Samedi,28,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,64,22,74.4,25.6
+2024-07-13,Saturday,Samedi,28,7,Soins de suite et réadaptation,75,2,1,65,10,86.7,36.9
+2024-07-14,Sunday,Dimanche,28,7,Chirurgie,390,52,37,283,107,72.6,5.5
+2024-07-14,Sunday,Dimanche,28,7,Gynéco-Obstétrique,46,12,15,42,4,91.3,4.0
+2024-07-14,Sunday,Dimanche,28,7,Médecine,732,91,114,657,75,89.8,6.5
+2024-07-14,Sunday,Dimanche,28,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-07-14,Sunday,Dimanche,28,7,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-07-15,Monday,Lundi,29,7,Chirurgie,390,59,39,303,87,77.7,5.5
+2024-07-15,Monday,Lundi,29,7,Gynéco-Obstétrique,46,10,8,44,2,95.7,4.0
+2024-07-15,Monday,Lundi,29,7,Médecine,732,84,138,603,129,82.4,6.5
+2024-07-15,Monday,Lundi,29,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,65,21,75.6,25.6
+2024-07-15,Monday,Lundi,29,7,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-07-16,Tuesday,Mardi,29,7,Chirurgie,390,49,46,306,84,78.5,5.5
+2024-07-16,Tuesday,Mardi,29,7,Gynéco-Obstétrique,46,7,11,40,6,87.0,4.0
+2024-07-16,Tuesday,Mardi,29,7,Médecine,732,124,84,643,89,87.8,6.5
+2024-07-16,Tuesday,Mardi,29,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-07-16,Tuesday,Mardi,29,7,Soins de suite et réadaptation,75,2,1,66,9,88.0,36.9
+2024-07-17,Wednesday,Mercredi,29,7,Chirurgie,390,47,59,294,96,75.4,5.5
+2024-07-17,Wednesday,Mercredi,29,7,Gynéco-Obstétrique,46,12,10,42,4,91.3,4.0
+2024-07-17,Wednesday,Mercredi,29,7,Médecine,732,78,125,596,136,81.4,6.5
+2024-07-17,Wednesday,Mercredi,29,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-07-17,Wednesday,Mercredi,29,7,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-07-18,Thursday,Jeudi,29,7,Chirurgie,390,49,57,286,104,73.3,5.5
+2024-07-18,Thursday,Jeudi,29,7,Gynéco-Obstétrique,46,10,9,43,3,93.5,4.0
+2024-07-18,Thursday,Jeudi,29,7,Médecine,732,103,114,585,147,79.9,6.5
+2024-07-18,Thursday,Jeudi,29,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,66,20,76.7,25.6
+2024-07-18,Thursday,Jeudi,29,7,Soins de suite et réadaptation,75,2,1,67,8,89.3,36.9
+2024-07-19,Friday,Vendredi,29,7,Chirurgie,390,59,56,289,101,74.1,5.5
+2024-07-19,Friday,Vendredi,29,7,Gynéco-Obstétrique,46,8,12,39,7,84.8,4.0
+2024-07-19,Friday,Vendredi,29,7,Médecine,732,80,79,586,146,80.1,6.5
+2024-07-19,Friday,Vendredi,29,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,1,68,18,79.1,25.6
+2024-07-19,Friday,Vendredi,29,7,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-07-20,Saturday,Samedi,29,7,Chirurgie,390,45,62,272,118,69.7,5.5
+2024-07-20,Saturday,Samedi,29,7,Gynéco-Obstétrique,46,11,6,44,2,95.7,4.0
+2024-07-20,Saturday,Samedi,29,7,Médecine,732,105,91,600,132,82.0,6.5
+2024-07-20,Saturday,Samedi,29,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,68,18,79.1,25.6
+2024-07-20,Saturday,Samedi,29,7,Soins de suite et réadaptation,75,2,1,68,7,90.7,36.9
+2024-07-21,Sunday,Dimanche,29,7,Chirurgie,390,56,37,291,99,74.6,5.5
+2024-07-21,Sunday,Dimanche,29,7,Gynéco-Obstétrique,46,12,12,44,2,95.7,4.0
+2024-07-21,Sunday,Dimanche,29,7,Médecine,732,98,103,595,137,81.3,6.5
+2024-07-21,Sunday,Dimanche,29,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-07-21,Sunday,Dimanche,29,7,Soins de suite et réadaptation,75,1,2,67,8,89.3,36.9
+2024-07-22,Monday,Lundi,30,7,Chirurgie,390,51,60,282,108,72.3,5.5
+2024-07-22,Monday,Lundi,30,7,Gynéco-Obstétrique,46,12,8,46,0,100.0,4.0
+2024-07-22,Monday,Lundi,30,7,Médecine,732,88,88,595,137,81.3,6.5
+2024-07-22,Monday,Lundi,30,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-07-22,Monday,Lundi,30,7,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-07-23,Tuesday,Mardi,30,7,Chirurgie,390,45,65,262,128,67.2,5.5
+2024-07-23,Tuesday,Mardi,30,7,Gynéco-Obstétrique,46,8,11,43,3,93.5,4.0
+2024-07-23,Tuesday,Mardi,30,7,Médecine,732,107,100,602,130,82.2,6.5
+2024-07-23,Tuesday,Mardi,30,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,67,19,77.9,25.6
+2024-07-23,Tuesday,Mardi,30,7,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-07-24,Wednesday,Mercredi,30,7,Chirurgie,390,46,48,260,130,66.7,5.5
+2024-07-24,Wednesday,Mercredi,30,7,Gynéco-Obstétrique,46,11,14,40,6,87.0,4.0
+2024-07-24,Wednesday,Mercredi,30,7,Médecine,732,116,71,647,85,88.4,6.5
+2024-07-24,Wednesday,Mercredi,30,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,67,19,77.9,25.6
+2024-07-24,Wednesday,Mercredi,30,7,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-07-25,Thursday,Jeudi,30,7,Chirurgie,390,46,47,259,131,66.4,5.5
+2024-07-25,Thursday,Jeudi,30,7,Gynéco-Obstétrique,46,11,9,42,4,91.3,4.0
+2024-07-25,Thursday,Jeudi,30,7,Médecine,732,81,124,604,128,82.5,6.5
+2024-07-25,Thursday,Jeudi,30,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-07-25,Thursday,Jeudi,30,7,Soins de suite et réadaptation,75,2,2,67,8,89.3,36.9
+2024-07-26,Friday,Vendredi,30,7,Chirurgie,390,39,33,265,125,67.9,5.5
+2024-07-26,Friday,Vendredi,30,7,Gynéco-Obstétrique,46,8,13,37,9,80.4,4.0
+2024-07-26,Friday,Vendredi,30,7,Médecine,732,110,79,635,97,86.7,6.5
+2024-07-26,Friday,Vendredi,30,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,66,20,76.7,25.6
+2024-07-26,Friday,Vendredi,30,7,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-07-27,Saturday,Samedi,30,7,Chirurgie,390,59,40,284,106,72.8,5.5
+2024-07-27,Saturday,Samedi,30,7,Gynéco-Obstétrique,46,8,12,33,13,71.7,4.0
+2024-07-27,Saturday,Samedi,30,7,Médecine,732,130,99,666,66,91.0,6.5
+2024-07-27,Saturday,Samedi,30,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,65,21,75.6,25.6
+2024-07-27,Saturday,Samedi,30,7,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-07-28,Sunday,Dimanche,30,7,Chirurgie,390,40,30,294,96,75.4,5.5
+2024-07-28,Sunday,Dimanche,30,7,Gynéco-Obstétrique,46,9,10,32,14,69.6,4.0
+2024-07-28,Sunday,Dimanche,30,7,Médecine,732,124,103,687,45,93.9,6.5
+2024-07-28,Sunday,Dimanche,30,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-07-28,Sunday,Dimanche,30,7,Soins de suite et réadaptation,75,1,2,66,9,88.0,36.9
+2024-07-29,Monday,Lundi,31,7,Chirurgie,390,43,39,298,92,76.4,5.5
+2024-07-29,Monday,Lundi,31,7,Gynéco-Obstétrique,46,11,7,36,10,78.3,4.0
+2024-07-29,Monday,Lundi,31,7,Médecine,732,137,142,682,50,93.2,6.5
+2024-07-29,Monday,Lundi,31,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-07-29,Monday,Lundi,31,7,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-07-30,Tuesday,Mardi,31,7,Chirurgie,390,59,65,292,98,74.9,5.5
+2024-07-30,Tuesday,Mardi,31,7,Gynéco-Obstétrique,46,9,8,37,9,80.4,4.0
+2024-07-30,Tuesday,Mardi,31,7,Médecine,732,101,125,658,74,89.9,6.5
+2024-07-30,Tuesday,Mardi,31,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-07-30,Tuesday,Mardi,31,7,Soins de suite et réadaptation,75,1,2,65,10,86.7,36.9
+2024-07-31,Wednesday,Mercredi,31,7,Chirurgie,390,42,74,260,130,66.7,5.5
+2024-07-31,Wednesday,Mercredi,31,7,Gynéco-Obstétrique,46,11,9,39,7,84.8,4.0
+2024-07-31,Wednesday,Mercredi,31,7,Médecine,732,115,128,645,87,88.1,6.5
+2024-07-31,Wednesday,Mercredi,31,7,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-07-31,Wednesday,Mercredi,31,7,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-08-01,Thursday,Jeudi,31,8,Chirurgie,390,54,44,270,120,69.2,5.5
+2024-08-01,Thursday,Jeudi,31,8,Gynéco-Obstétrique,46,9,9,39,7,84.8,4.0
+2024-08-01,Thursday,Jeudi,31,8,Médecine,732,90,112,623,109,85.1,6.5
+2024-08-01,Thursday,Jeudi,31,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-08-01,Thursday,Jeudi,31,8,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-08-02,Friday,Vendredi,31,8,Chirurgie,390,33,68,235,155,60.3,5.5
+2024-08-02,Friday,Vendredi,31,8,Gynéco-Obstétrique,46,10,5,44,2,95.7,4.0
+2024-08-02,Friday,Vendredi,31,8,Médecine,732,122,62,683,49,93.3,6.5
+2024-08-02,Friday,Vendredi,31,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-08-02,Friday,Vendredi,31,8,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-08-03,Saturday,Samedi,31,8,Chirurgie,390,37,28,244,146,62.6,5.5
+2024-08-03,Saturday,Samedi,31,8,Gynéco-Obstétrique,46,11,8,46,0,100.0,4.0
+2024-08-03,Saturday,Samedi,31,8,Médecine,732,86,63,706,26,96.4,6.5
+2024-08-03,Saturday,Samedi,31,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-08-03,Saturday,Samedi,31,8,Soins de suite et réadaptation,75,2,1,64,11,85.3,36.9
+2024-08-04,Sunday,Dimanche,31,8,Chirurgie,390,55,62,237,153,60.8,5.5
+2024-08-04,Sunday,Dimanche,31,8,Gynéco-Obstétrique,46,8,7,46,0,100.0,4.0
+2024-08-04,Sunday,Dimanche,31,8,Médecine,732,101,124,683,49,93.3,6.5
+2024-08-04,Sunday,Dimanche,31,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,64,22,74.4,25.6
+2024-08-04,Sunday,Dimanche,31,8,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-08-05,Monday,Lundi,32,8,Chirurgie,390,57,47,247,143,63.3,5.5
+2024-08-05,Monday,Lundi,32,8,Gynéco-Obstétrique,46,7,8,45,1,97.8,4.0
+2024-08-05,Monday,Lundi,32,8,Médecine,732,129,106,706,26,96.4,6.5
+2024-08-05,Monday,Lundi,32,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-08-05,Monday,Lundi,32,8,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-08-06,Tuesday,Mardi,32,8,Chirurgie,390,51,52,246,144,63.1,5.5
+2024-08-06,Tuesday,Mardi,32,8,Gynéco-Obstétrique,46,9,15,39,7,84.8,4.0
+2024-08-06,Tuesday,Mardi,32,8,Médecine,732,131,78,732,0,100.0,6.5
+2024-08-06,Tuesday,Mardi,32,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-08-06,Tuesday,Mardi,32,8,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-08-07,Wednesday,Mercredi,32,8,Chirurgie,390,53,47,252,138,64.6,5.5
+2024-08-07,Wednesday,Mercredi,32,8,Gynéco-Obstétrique,46,9,10,38,8,82.6,4.0
+2024-08-07,Wednesday,Mercredi,32,8,Médecine,732,78,111,699,33,95.5,6.5
+2024-08-07,Wednesday,Mercredi,32,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,65,21,75.6,25.6
+2024-08-07,Wednesday,Mercredi,32,8,Soins de suite et réadaptation,75,2,2,64,11,85.3,36.9
+2024-08-08,Thursday,Jeudi,32,8,Chirurgie,390,48,45,255,135,65.4,5.5
+2024-08-08,Thursday,Jeudi,32,8,Gynéco-Obstétrique,46,11,9,40,6,87.0,4.0
+2024-08-08,Thursday,Jeudi,32,8,Médecine,732,111,106,704,28,96.2,6.5
+2024-08-08,Thursday,Jeudi,32,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-08-08,Thursday,Jeudi,32,8,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-08-09,Friday,Vendredi,32,8,Chirurgie,390,42,43,254,136,65.1,5.5
+2024-08-09,Friday,Vendredi,32,8,Gynéco-Obstétrique,46,10,7,43,3,93.5,4.0
+2024-08-09,Friday,Vendredi,32,8,Médecine,732,73,106,671,61,91.7,6.5
+2024-08-09,Friday,Vendredi,32,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,1,65,21,75.6,25.6
+2024-08-09,Friday,Vendredi,32,8,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-08-10,Saturday,Samedi,32,8,Chirurgie,390,35,45,244,146,62.6,5.5
+2024-08-10,Saturday,Samedi,32,8,Gynéco-Obstétrique,46,12,14,41,5,89.1,4.0
+2024-08-10,Saturday,Samedi,32,8,Médecine,732,84,117,638,94,87.2,6.5
+2024-08-10,Saturday,Samedi,32,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-08-10,Saturday,Samedi,32,8,Soins de suite et réadaptation,75,2,1,64,11,85.3,36.9
+2024-08-11,Sunday,Dimanche,32,8,Chirurgie,390,40,34,250,140,64.1,5.5
+2024-08-11,Sunday,Dimanche,32,8,Gynéco-Obstétrique,46,7,8,40,6,87.0,4.0
+2024-08-11,Sunday,Dimanche,32,8,Médecine,732,111,79,670,62,91.5,6.5
+2024-08-11,Sunday,Dimanche,32,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,65,21,75.6,25.6
+2024-08-11,Sunday,Dimanche,32,8,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-08-12,Monday,Lundi,33,8,Chirurgie,390,48,58,240,150,61.5,5.5
+2024-08-12,Monday,Lundi,33,8,Gynéco-Obstétrique,46,9,8,41,5,89.1,4.0
+2024-08-12,Monday,Lundi,33,8,Médecine,732,97,81,686,46,93.7,6.5
+2024-08-12,Monday,Lundi,33,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-08-12,Monday,Lundi,33,8,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-08-13,Tuesday,Mardi,33,8,Chirurgie,390,54,29,265,125,67.9,5.5
+2024-08-13,Tuesday,Mardi,33,8,Gynéco-Obstétrique,46,11,8,44,2,95.7,4.0
+2024-08-13,Tuesday,Mardi,33,8,Médecine,732,104,125,665,67,90.8,6.5
+2024-08-13,Tuesday,Mardi,33,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,64,22,74.4,25.6
+2024-08-13,Tuesday,Mardi,33,8,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-08-14,Wednesday,Mercredi,33,8,Chirurgie,390,40,57,248,142,63.6,5.5
+2024-08-14,Wednesday,Mercredi,33,8,Gynéco-Obstétrique,46,13,13,44,2,95.7,4.0
+2024-08-14,Wednesday,Mercredi,33,8,Médecine,732,89,112,642,90,87.7,6.5
+2024-08-14,Wednesday,Mercredi,33,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-08-14,Wednesday,Mercredi,33,8,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-08-15,Thursday,Jeudi,33,8,Chirurgie,390,40,43,245,145,62.8,5.5
+2024-08-15,Thursday,Jeudi,33,8,Gynéco-Obstétrique,46,10,13,41,5,89.1,4.0
+2024-08-15,Thursday,Jeudi,33,8,Médecine,732,97,83,656,76,89.6,6.5
+2024-08-15,Thursday,Jeudi,33,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-08-15,Thursday,Jeudi,33,8,Soins de suite et réadaptation,75,1,2,62,13,82.7,36.9
+2024-08-16,Friday,Vendredi,33,8,Chirurgie,390,51,35,261,129,66.9,5.5
+2024-08-16,Friday,Vendredi,33,8,Gynéco-Obstétrique,46,12,9,44,2,95.7,4.0
+2024-08-16,Friday,Vendredi,33,8,Médecine,732,103,80,679,53,92.8,6.5
+2024-08-16,Friday,Vendredi,33,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,63,23,73.3,25.6
+2024-08-16,Friday,Vendredi,33,8,Soins de suite et réadaptation,75,1,2,61,14,81.3,36.9
+2024-08-17,Saturday,Samedi,33,8,Chirurgie,390,48,34,275,115,70.5,5.5
+2024-08-17,Saturday,Samedi,33,8,Gynéco-Obstétrique,46,9,11,42,4,91.3,4.0
+2024-08-17,Saturday,Samedi,33,8,Médecine,732,96,79,696,36,95.1,6.5
+2024-08-17,Saturday,Samedi,33,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-08-17,Saturday,Samedi,33,8,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-08-18,Sunday,Dimanche,33,8,Chirurgie,390,43,53,265,125,67.9,5.5
+2024-08-18,Sunday,Dimanche,33,8,Gynéco-Obstétrique,46,11,10,43,3,93.5,4.0
+2024-08-18,Sunday,Dimanche,33,8,Médecine,732,136,107,725,7,99.0,6.5
+2024-08-18,Sunday,Dimanche,33,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,64,22,74.4,25.6
+2024-08-18,Sunday,Dimanche,33,8,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-08-19,Monday,Lundi,34,8,Chirurgie,390,36,52,249,141,63.8,5.5
+2024-08-19,Monday,Lundi,34,8,Gynéco-Obstétrique,46,7,9,41,5,89.1,4.0
+2024-08-19,Monday,Lundi,34,8,Médecine,732,94,116,703,29,96.0,6.5
+2024-08-19,Monday,Lundi,34,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,63,23,73.3,25.6
+2024-08-19,Monday,Lundi,34,8,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-08-20,Tuesday,Mardi,34,8,Chirurgie,390,47,50,246,144,63.1,5.5
+2024-08-20,Tuesday,Mardi,34,8,Gynéco-Obstétrique,46,10,10,41,5,89.1,4.0
+2024-08-20,Tuesday,Mardi,34,8,Médecine,732,103,103,703,29,96.0,6.5
+2024-08-20,Tuesday,Mardi,34,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,63,23,73.3,25.6
+2024-08-20,Tuesday,Mardi,34,8,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-08-21,Wednesday,Mercredi,34,8,Chirurgie,390,49,56,239,151,61.3,5.5
+2024-08-21,Wednesday,Mercredi,34,8,Gynéco-Obstétrique,46,13,7,46,0,100.0,4.0
+2024-08-21,Wednesday,Mercredi,34,8,Médecine,732,115,124,694,38,94.8,6.5
+2024-08-21,Wednesday,Mercredi,34,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-08-21,Wednesday,Mercredi,34,8,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-08-22,Thursday,Jeudi,34,8,Chirurgie,390,48,39,248,142,63.6,5.5
+2024-08-22,Thursday,Jeudi,34,8,Gynéco-Obstétrique,46,11,14,43,3,93.5,4.0
+2024-08-22,Thursday,Jeudi,34,8,Médecine,732,97,94,697,35,95.2,6.5
+2024-08-22,Thursday,Jeudi,34,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-08-22,Thursday,Jeudi,34,8,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-08-23,Friday,Vendredi,34,8,Chirurgie,390,48,49,247,143,63.3,5.5
+2024-08-23,Friday,Vendredi,34,8,Gynéco-Obstétrique,46,13,9,46,0,100.0,4.0
+2024-08-23,Friday,Vendredi,34,8,Médecine,732,101,64,732,0,100.0,6.5
+2024-08-23,Friday,Vendredi,34,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,1,65,21,75.6,25.6
+2024-08-23,Friday,Vendredi,34,8,Soins de suite et réadaptation,75,2,1,62,13,82.7,36.9
+2024-08-24,Saturday,Samedi,34,8,Chirurgie,390,48,45,250,140,64.1,5.5
+2024-08-24,Saturday,Samedi,34,8,Gynéco-Obstétrique,46,11,12,45,1,97.8,4.0
+2024-08-24,Saturday,Samedi,34,8,Médecine,732,81,143,670,62,91.5,6.5
+2024-08-24,Saturday,Samedi,34,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-08-24,Saturday,Samedi,34,8,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-08-25,Sunday,Dimanche,34,8,Chirurgie,390,42,39,253,137,64.9,5.5
+2024-08-25,Sunday,Dimanche,34,8,Gynéco-Obstétrique,46,10,11,44,2,95.7,4.0
+2024-08-25,Sunday,Dimanche,34,8,Médecine,732,131,97,704,28,96.2,6.5
+2024-08-25,Sunday,Dimanche,34,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,66,20,76.7,25.6
+2024-08-25,Sunday,Dimanche,34,8,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-08-26,Monday,Lundi,35,8,Chirurgie,390,37,62,228,162,58.5,5.5
+2024-08-26,Monday,Lundi,35,8,Gynéco-Obstétrique,46,11,6,46,0,100.0,4.0
+2024-08-26,Monday,Lundi,35,8,Médecine,732,114,115,703,29,96.0,6.5
+2024-08-26,Monday,Lundi,35,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-08-26,Monday,Lundi,35,8,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-08-27,Tuesday,Mardi,35,8,Chirurgie,390,38,35,231,159,59.2,5.5
+2024-08-27,Tuesday,Mardi,35,8,Gynéco-Obstétrique,46,11,11,46,0,100.0,4.0
+2024-08-27,Tuesday,Mardi,35,8,Médecine,732,137,132,708,24,96.7,6.5
+2024-08-27,Tuesday,Mardi,35,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-08-27,Tuesday,Mardi,35,8,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-08-28,Wednesday,Mercredi,35,8,Chirurgie,390,42,49,224,166,57.4,5.5
+2024-08-28,Wednesday,Mercredi,35,8,Gynéco-Obstétrique,46,10,16,40,6,87.0,4.0
+2024-08-28,Wednesday,Mercredi,35,8,Médecine,732,103,88,723,9,98.8,6.5
+2024-08-28,Wednesday,Mercredi,35,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-08-28,Wednesday,Mercredi,35,8,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-08-29,Thursday,Jeudi,35,8,Chirurgie,390,45,50,219,171,56.2,5.5
+2024-08-29,Thursday,Jeudi,35,8,Gynéco-Obstétrique,46,9,9,40,6,87.0,4.0
+2024-08-29,Thursday,Jeudi,35,8,Médecine,732,80,115,688,44,94.0,6.5
+2024-08-29,Thursday,Jeudi,35,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-08-29,Thursday,Jeudi,35,8,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-08-30,Friday,Vendredi,35,8,Chirurgie,390,42,42,219,171,56.2,5.5
+2024-08-30,Friday,Vendredi,35,8,Gynéco-Obstétrique,46,13,8,45,1,97.8,4.0
+2024-08-30,Friday,Vendredi,35,8,Médecine,732,93,75,706,26,96.4,6.5
+2024-08-30,Friday,Vendredi,35,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,67,19,77.9,25.6
+2024-08-30,Friday,Vendredi,35,8,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-08-31,Saturday,Samedi,35,8,Chirurgie,390,41,55,205,185,52.6,5.5
+2024-08-31,Saturday,Samedi,35,8,Gynéco-Obstétrique,46,9,10,44,2,95.7,4.0
+2024-08-31,Saturday,Samedi,35,8,Médecine,732,95,85,716,16,97.8,6.5
+2024-08-31,Saturday,Samedi,35,8,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,3,65,21,75.6,25.6
+2024-08-31,Saturday,Samedi,35,8,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-09-01,Sunday,Dimanche,35,9,Chirurgie,390,39,39,205,185,52.6,5.5
+2024-09-01,Sunday,Dimanche,35,9,Gynéco-Obstétrique,46,11,11,44,2,95.7,4.0
+2024-09-01,Sunday,Dimanche,35,9,Médecine,732,132,129,719,13,98.2,6.5
+2024-09-01,Sunday,Dimanche,35,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-09-01,Sunday,Dimanche,35,9,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-09-02,Monday,Lundi,36,9,Chirurgie,390,52,40,217,173,55.6,5.5
+2024-09-02,Monday,Lundi,36,9,Gynéco-Obstétrique,46,8,9,43,3,93.5,4.0
+2024-09-02,Monday,Lundi,36,9,Médecine,732,105,143,681,51,93.0,6.5
+2024-09-02,Monday,Lundi,36,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,64,22,74.4,25.6
+2024-09-02,Monday,Lundi,36,9,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-09-03,Tuesday,Mardi,36,9,Chirurgie,390,46,38,225,165,57.7,5.5
+2024-09-03,Tuesday,Mardi,36,9,Gynéco-Obstétrique,46,9,10,42,4,91.3,4.0
+2024-09-03,Tuesday,Mardi,36,9,Médecine,732,106,86,701,31,95.8,6.5
+2024-09-03,Tuesday,Mardi,36,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,3,62,24,72.1,25.6
+2024-09-03,Tuesday,Mardi,36,9,Soins de suite et réadaptation,75,2,1,63,12,84.0,36.9
+2024-09-04,Wednesday,Mercredi,36,9,Chirurgie,390,48,39,234,156,60.0,5.5
+2024-09-04,Wednesday,Mercredi,36,9,Gynéco-Obstétrique,46,11,11,42,4,91.3,4.0
+2024-09-04,Wednesday,Mercredi,36,9,Médecine,732,129,119,711,21,97.1,6.5
+2024-09-04,Wednesday,Mercredi,36,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,63,23,73.3,25.6
+2024-09-04,Wednesday,Mercredi,36,9,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-09-05,Thursday,Jeudi,36,9,Chirurgie,390,54,59,229,161,58.7,5.5
+2024-09-05,Thursday,Jeudi,36,9,Gynéco-Obstétrique,46,7,12,37,9,80.4,4.0
+2024-09-05,Thursday,Jeudi,36,9,Médecine,732,89,105,695,37,94.9,6.5
+2024-09-05,Thursday,Jeudi,36,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-09-05,Thursday,Jeudi,36,9,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-09-06,Friday,Vendredi,36,9,Chirurgie,390,43,30,242,148,62.1,5.5
+2024-09-06,Friday,Vendredi,36,9,Gynéco-Obstétrique,46,10,11,36,10,78.3,4.0
+2024-09-06,Friday,Vendredi,36,9,Médecine,732,91,77,709,23,96.9,6.5
+2024-09-06,Friday,Vendredi,36,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-09-06,Friday,Vendredi,36,9,Soins de suite et réadaptation,75,1,2,62,13,82.7,36.9
+2024-09-07,Saturday,Samedi,36,9,Chirurgie,390,47,61,228,162,58.5,5.5
+2024-09-07,Saturday,Samedi,36,9,Gynéco-Obstétrique,46,11,10,37,9,80.4,4.0
+2024-09-07,Saturday,Samedi,36,9,Médecine,732,120,150,679,53,92.8,6.5
+2024-09-07,Saturday,Samedi,36,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-09-07,Saturday,Samedi,36,9,Soins de suite et réadaptation,75,2,1,63,12,84.0,36.9
+2024-09-08,Sunday,Dimanche,36,9,Chirurgie,390,41,55,214,176,54.9,5.5
+2024-09-08,Sunday,Dimanche,36,9,Gynéco-Obstétrique,46,11,11,37,9,80.4,4.0
+2024-09-08,Sunday,Dimanche,36,9,Médecine,732,83,116,646,86,88.3,6.5
+2024-09-08,Sunday,Dimanche,36,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-09-08,Sunday,Dimanche,36,9,Soins de suite et réadaptation,75,1,2,62,13,82.7,36.9
+2024-09-09,Monday,Lundi,37,9,Chirurgie,390,59,34,239,151,61.3,5.5
+2024-09-09,Monday,Lundi,37,9,Gynéco-Obstétrique,46,11,9,39,7,84.8,4.0
+2024-09-09,Monday,Lundi,37,9,Médecine,732,95,89,652,80,89.1,6.5
+2024-09-09,Monday,Lundi,37,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,62,24,72.1,25.6
+2024-09-09,Monday,Lundi,37,9,Soins de suite et réadaptation,75,1,2,61,14,81.3,36.9
+2024-09-10,Tuesday,Mardi,37,9,Chirurgie,390,51,57,233,157,59.7,5.5
+2024-09-10,Tuesday,Mardi,37,9,Gynéco-Obstétrique,46,13,11,41,5,89.1,4.0
+2024-09-10,Tuesday,Mardi,37,9,Médecine,732,96,82,666,66,91.0,6.5
+2024-09-10,Tuesday,Mardi,37,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,63,23,73.3,25.6
+2024-09-10,Tuesday,Mardi,37,9,Soins de suite et réadaptation,75,2,1,62,13,82.7,36.9
+2024-09-11,Wednesday,Mercredi,37,9,Chirurgie,390,44,40,237,153,60.8,5.5
+2024-09-11,Wednesday,Mercredi,37,9,Gynéco-Obstétrique,46,11,7,45,1,97.8,4.0
+2024-09-11,Wednesday,Mercredi,37,9,Médecine,732,106,85,687,45,93.9,6.5
+2024-09-11,Wednesday,Mercredi,37,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-09-11,Wednesday,Mercredi,37,9,Soins de suite et réadaptation,75,1,2,61,14,81.3,36.9
+2024-09-12,Thursday,Jeudi,37,9,Chirurgie,390,43,34,246,144,63.1,5.5
+2024-09-12,Thursday,Jeudi,37,9,Gynéco-Obstétrique,46,8,11,42,4,91.3,4.0
+2024-09-12,Thursday,Jeudi,37,9,Médecine,732,109,104,692,40,94.5,6.5
+2024-09-12,Thursday,Jeudi,37,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-09-12,Thursday,Jeudi,37,9,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-09-13,Friday,Vendredi,37,9,Chirurgie,390,43,33,256,134,65.6,5.5
+2024-09-13,Friday,Vendredi,37,9,Gynéco-Obstétrique,46,10,9,43,3,93.5,4.0
+2024-09-13,Friday,Vendredi,37,9,Médecine,732,101,87,706,26,96.4,6.5
+2024-09-13,Friday,Vendredi,37,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,64,22,74.4,25.6
+2024-09-13,Friday,Vendredi,37,9,Soins de suite et réadaptation,75,1,2,60,15,80.0,36.9
+2024-09-14,Saturday,Samedi,37,9,Chirurgie,390,47,39,264,126,67.7,5.5
+2024-09-14,Saturday,Samedi,37,9,Gynéco-Obstétrique,46,10,14,39,7,84.8,4.0
+2024-09-14,Saturday,Samedi,37,9,Médecine,732,96,125,677,55,92.5,6.5
+2024-09-14,Saturday,Samedi,37,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-09-14,Saturday,Samedi,37,9,Soins de suite et réadaptation,75,1,2,59,16,78.7,36.9
+2024-09-15,Sunday,Dimanche,37,9,Chirurgie,390,49,33,280,110,71.8,5.5
+2024-09-15,Sunday,Dimanche,37,9,Gynéco-Obstétrique,46,11,7,43,3,93.5,4.0
+2024-09-15,Sunday,Dimanche,37,9,Médecine,732,113,83,707,25,96.6,6.5
+2024-09-15,Sunday,Dimanche,37,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,65,21,75.6,25.6
+2024-09-15,Sunday,Dimanche,37,9,Soins de suite et réadaptation,75,1,1,59,16,78.7,36.9
+2024-09-16,Monday,Lundi,38,9,Chirurgie,390,50,59,271,119,69.5,5.5
+2024-09-16,Monday,Lundi,38,9,Gynéco-Obstétrique,46,10,9,44,2,95.7,4.0
+2024-09-16,Monday,Lundi,38,9,Médecine,732,107,125,689,43,94.1,6.5
+2024-09-16,Monday,Lundi,38,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-09-16,Monday,Lundi,38,9,Soins de suite et réadaptation,75,1,0,60,15,80.0,36.9
+2024-09-17,Tuesday,Mardi,38,9,Chirurgie,390,33,52,252,138,64.6,5.5
+2024-09-17,Tuesday,Mardi,38,9,Gynéco-Obstétrique,46,9,10,43,3,93.5,4.0
+2024-09-17,Tuesday,Mardi,38,9,Médecine,732,79,117,651,81,88.9,6.5
+2024-09-17,Tuesday,Mardi,38,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-09-17,Tuesday,Mardi,38,9,Soins de suite et réadaptation,75,1,1,60,15,80.0,36.9
+2024-09-18,Wednesday,Mercredi,38,9,Chirurgie,390,56,34,274,116,70.3,5.5
+2024-09-18,Wednesday,Mercredi,38,9,Gynéco-Obstétrique,46,9,8,44,2,95.7,4.0
+2024-09-18,Wednesday,Mercredi,38,9,Médecine,732,95,111,635,97,86.7,6.5
+2024-09-18,Wednesday,Mercredi,38,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-09-18,Wednesday,Mercredi,38,9,Soins de suite et réadaptation,75,1,1,60,15,80.0,36.9
+2024-09-19,Thursday,Jeudi,38,9,Chirurgie,390,59,53,280,110,71.8,5.5
+2024-09-19,Thursday,Jeudi,38,9,Gynéco-Obstétrique,46,10,9,45,1,97.8,4.0
+2024-09-19,Thursday,Jeudi,38,9,Médecine,732,93,62,666,66,91.0,6.5
+2024-09-19,Thursday,Jeudi,38,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-09-19,Thursday,Jeudi,38,9,Soins de suite et réadaptation,75,2,1,61,14,81.3,36.9
+2024-09-20,Friday,Vendredi,38,9,Chirurgie,390,42,50,272,118,69.7,5.5
+2024-09-20,Friday,Vendredi,38,9,Gynéco-Obstétrique,46,7,15,37,9,80.4,4.0
+2024-09-20,Friday,Vendredi,38,9,Médecine,732,79,103,642,90,87.7,6.5
+2024-09-20,Friday,Vendredi,38,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-09-20,Friday,Vendredi,38,9,Soins de suite et réadaptation,75,1,2,60,15,80.0,36.9
+2024-09-21,Saturday,Samedi,38,9,Chirurgie,390,51,50,273,117,70.0,5.5
+2024-09-21,Saturday,Samedi,38,9,Gynéco-Obstétrique,46,12,8,41,5,89.1,4.0
+2024-09-21,Saturday,Samedi,38,9,Médecine,732,109,80,671,61,91.7,6.5
+2024-09-21,Saturday,Samedi,38,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,66,20,76.7,25.6
+2024-09-21,Saturday,Samedi,38,9,Soins de suite et réadaptation,75,2,1,61,14,81.3,36.9
+2024-09-22,Sunday,Dimanche,38,9,Chirurgie,390,51,40,284,106,72.8,5.5
+2024-09-22,Sunday,Dimanche,38,9,Gynéco-Obstétrique,46,10,7,44,2,95.7,4.0
+2024-09-22,Sunday,Dimanche,38,9,Médecine,732,115,68,718,14,98.1,6.5
+2024-09-22,Sunday,Dimanche,38,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,65,21,75.6,25.6
+2024-09-22,Sunday,Dimanche,38,9,Soins de suite et réadaptation,75,2,2,61,14,81.3,36.9
+2024-09-23,Monday,Lundi,39,9,Chirurgie,390,48,37,295,95,75.6,5.5
+2024-09-23,Monday,Lundi,39,9,Gynéco-Obstétrique,46,13,15,42,4,91.3,4.0
+2024-09-23,Monday,Lundi,39,9,Médecine,732,104,83,732,0,100.0,6.5
+2024-09-23,Monday,Lundi,39,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-09-23,Monday,Lundi,39,9,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-09-24,Tuesday,Mardi,39,9,Chirurgie,390,46,43,298,92,76.4,5.5
+2024-09-24,Tuesday,Mardi,39,9,Gynéco-Obstétrique,46,10,12,40,6,87.0,4.0
+2024-09-24,Tuesday,Mardi,39,9,Médecine,732,95,113,714,18,97.5,6.5
+2024-09-24,Tuesday,Mardi,39,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-09-24,Tuesday,Mardi,39,9,Soins de suite et réadaptation,75,2,2,61,14,81.3,36.9
+2024-09-25,Wednesday,Mercredi,39,9,Chirurgie,390,42,67,273,117,70.0,5.5
+2024-09-25,Wednesday,Mercredi,39,9,Gynéco-Obstétrique,46,10,7,43,3,93.5,4.0
+2024-09-25,Wednesday,Mercredi,39,9,Médecine,732,91,101,704,28,96.2,6.5
+2024-09-25,Wednesday,Mercredi,39,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-09-25,Wednesday,Mercredi,39,9,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-09-26,Thursday,Jeudi,39,9,Chirurgie,390,55,55,273,117,70.0,5.5
+2024-09-26,Thursday,Jeudi,39,9,Gynéco-Obstétrique,46,9,11,41,5,89.1,4.0
+2024-09-26,Thursday,Jeudi,39,9,Médecine,732,121,95,730,2,99.7,6.5
+2024-09-26,Thursday,Jeudi,39,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-09-26,Thursday,Jeudi,39,9,Soins de suite et réadaptation,75,2,1,62,13,82.7,36.9
+2024-09-27,Friday,Vendredi,39,9,Chirurgie,390,39,46,266,124,68.2,5.5
+2024-09-27,Friday,Vendredi,39,9,Gynéco-Obstétrique,46,9,9,41,5,89.1,4.0
+2024-09-27,Friday,Vendredi,39,9,Médecine,732,118,86,732,0,100.0,6.5
+2024-09-27,Friday,Vendredi,39,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,64,22,74.4,25.6
+2024-09-27,Friday,Vendredi,39,9,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-09-28,Saturday,Samedi,39,9,Chirurgie,390,56,49,273,117,70.0,5.5
+2024-09-28,Saturday,Samedi,39,9,Gynéco-Obstétrique,46,10,10,41,5,89.1,4.0
+2024-09-28,Saturday,Samedi,39,9,Médecine,732,113,145,700,32,95.6,6.5
+2024-09-28,Saturday,Samedi,39,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-09-28,Saturday,Samedi,39,9,Soins de suite et réadaptation,75,2,1,63,12,84.0,36.9
+2024-09-29,Sunday,Dimanche,39,9,Chirurgie,390,62,53,282,108,72.3,5.5
+2024-09-29,Sunday,Dimanche,39,9,Gynéco-Obstétrique,46,10,8,43,3,93.5,4.0
+2024-09-29,Sunday,Dimanche,39,9,Médecine,732,73,90,683,49,93.3,6.5
+2024-09-29,Sunday,Dimanche,39,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-09-29,Sunday,Dimanche,39,9,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-09-30,Monday,Lundi,40,9,Chirurgie,390,49,48,283,107,72.6,5.5
+2024-09-30,Monday,Lundi,40,9,Gynéco-Obstétrique,46,9,7,45,1,97.8,4.0
+2024-09-30,Monday,Lundi,40,9,Médecine,732,114,100,697,35,95.2,6.5
+2024-09-30,Monday,Lundi,40,9,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,63,23,73.3,25.6
+2024-09-30,Monday,Lundi,40,9,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-01,Tuesday,Mardi,40,10,Chirurgie,390,48,49,282,108,72.3,5.5
+2024-10-01,Tuesday,Mardi,40,10,Gynéco-Obstétrique,46,11,6,46,0,100.0,4.0
+2024-10-01,Tuesday,Mardi,40,10,Médecine,732,111,94,714,18,97.5,6.5
+2024-10-01,Tuesday,Mardi,40,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,64,22,74.4,25.6
+2024-10-01,Tuesday,Mardi,40,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-02,Wednesday,Mercredi,40,10,Chirurgie,390,52,61,273,117,70.0,5.5
+2024-10-02,Wednesday,Mercredi,40,10,Gynéco-Obstétrique,46,12,14,44,2,95.7,4.0
+2024-10-02,Wednesday,Mercredi,40,10,Médecine,732,106,106,714,18,97.5,6.5
+2024-10-02,Wednesday,Mercredi,40,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-10-02,Wednesday,Mercredi,40,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-03,Thursday,Jeudi,40,10,Chirurgie,390,42,36,279,111,71.5,5.5
+2024-10-03,Thursday,Jeudi,40,10,Gynéco-Obstétrique,46,9,6,46,0,100.0,4.0
+2024-10-03,Thursday,Jeudi,40,10,Médecine,732,123,115,722,10,98.6,6.5
+2024-10-03,Thursday,Jeudi,40,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,65,21,75.6,25.6
+2024-10-03,Thursday,Jeudi,40,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-04,Friday,Vendredi,40,10,Chirurgie,390,34,55,258,132,66.2,5.5
+2024-10-04,Friday,Vendredi,40,10,Gynéco-Obstétrique,46,9,11,44,2,95.7,4.0
+2024-10-04,Friday,Vendredi,40,10,Médecine,732,110,101,731,1,99.9,6.5
+2024-10-04,Friday,Vendredi,40,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,66,20,76.7,25.6
+2024-10-04,Friday,Vendredi,40,10,Soins de suite et réadaptation,75,2,2,63,12,84.0,36.9
+2024-10-05,Saturday,Samedi,40,10,Chirurgie,390,39,28,269,121,69.0,5.5
+2024-10-05,Saturday,Samedi,40,10,Gynéco-Obstétrique,46,8,9,43,3,93.5,4.0
+2024-10-05,Saturday,Samedi,40,10,Médecine,732,97,102,726,6,99.2,6.5
+2024-10-05,Saturday,Samedi,40,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-10-05,Saturday,Samedi,40,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-06,Sunday,Dimanche,40,10,Chirurgie,390,50,68,251,139,64.4,5.5
+2024-10-06,Sunday,Dimanche,40,10,Gynéco-Obstétrique,46,12,12,43,3,93.5,4.0
+2024-10-06,Sunday,Dimanche,40,10,Médecine,732,111,102,732,0,100.0,6.5
+2024-10-06,Sunday,Dimanche,40,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,1,68,18,79.1,25.6
+2024-10-06,Sunday,Dimanche,40,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-07,Monday,Lundi,41,10,Chirurgie,390,47,53,245,145,62.8,5.5
+2024-10-07,Monday,Lundi,41,10,Gynéco-Obstétrique,46,8,7,44,2,95.7,4.0
+2024-10-07,Monday,Lundi,41,10,Médecine,732,110,157,685,47,93.6,6.5
+2024-10-07,Monday,Lundi,41,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,67,19,77.9,25.6
+2024-10-07,Monday,Lundi,41,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-08,Tuesday,Mardi,41,10,Chirurgie,390,48,43,250,140,64.1,5.5
+2024-10-08,Tuesday,Mardi,41,10,Gynéco-Obstétrique,46,9,10,43,3,93.5,4.0
+2024-10-08,Tuesday,Mardi,41,10,Médecine,732,119,98,706,26,96.4,6.5
+2024-10-08,Tuesday,Mardi,41,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,67,19,77.9,25.6
+2024-10-08,Tuesday,Mardi,41,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-09,Wednesday,Mercredi,41,10,Chirurgie,390,54,42,262,128,67.2,5.5
+2024-10-09,Wednesday,Mercredi,41,10,Gynéco-Obstétrique,46,11,9,45,1,97.8,4.0
+2024-10-09,Wednesday,Mercredi,41,10,Médecine,732,124,99,731,1,99.9,6.5
+2024-10-09,Wednesday,Mercredi,41,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-10-09,Wednesday,Mercredi,41,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-10,Thursday,Jeudi,41,10,Chirurgie,390,49,50,261,129,66.9,5.5
+2024-10-10,Thursday,Jeudi,41,10,Gynéco-Obstétrique,46,11,15,41,5,89.1,4.0
+2024-10-10,Thursday,Jeudi,41,10,Médecine,732,73,89,715,17,97.7,6.5
+2024-10-10,Thursday,Jeudi,41,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-10-10,Thursday,Jeudi,41,10,Soins de suite et réadaptation,75,2,1,64,11,85.3,36.9
+2024-10-11,Friday,Vendredi,41,10,Chirurgie,390,42,56,247,143,63.3,5.5
+2024-10-11,Friday,Vendredi,41,10,Gynéco-Obstétrique,46,11,10,42,4,91.3,4.0
+2024-10-11,Friday,Vendredi,41,10,Médecine,732,75,102,688,44,94.0,6.5
+2024-10-11,Friday,Vendredi,41,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-10-11,Friday,Vendredi,41,10,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-10-12,Saturday,Samedi,41,10,Chirurgie,390,46,38,255,135,65.4,5.5
+2024-10-12,Saturday,Samedi,41,10,Gynéco-Obstétrique,46,10,9,43,3,93.5,4.0
+2024-10-12,Saturday,Samedi,41,10,Médecine,732,105,141,652,80,89.1,6.5
+2024-10-12,Saturday,Samedi,41,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,67,19,77.9,25.6
+2024-10-12,Saturday,Samedi,41,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-13,Sunday,Dimanche,41,10,Chirurgie,390,51,38,268,122,68.7,5.5
+2024-10-13,Sunday,Dimanche,41,10,Gynéco-Obstétrique,46,12,9,46,0,100.0,4.0
+2024-10-13,Sunday,Dimanche,41,10,Médecine,732,110,95,667,65,91.1,6.5
+2024-10-13,Sunday,Dimanche,41,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-10-13,Sunday,Dimanche,41,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-14,Monday,Lundi,42,10,Chirurgie,390,47,48,267,123,68.5,5.5
+2024-10-14,Monday,Lundi,42,10,Gynéco-Obstétrique,46,10,11,45,1,97.8,4.0
+2024-10-14,Monday,Lundi,42,10,Médecine,732,118,61,724,8,98.9,6.5
+2024-10-14,Monday,Lundi,42,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,68,18,79.1,25.6
+2024-10-14,Monday,Lundi,42,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-15,Tuesday,Mardi,42,10,Chirurgie,390,55,53,269,121,69.0,5.5
+2024-10-15,Tuesday,Mardi,42,10,Gynéco-Obstétrique,46,9,8,46,0,100.0,4.0
+2024-10-15,Tuesday,Mardi,42,10,Médecine,732,109,128,705,27,96.3,6.5
+2024-10-15,Tuesday,Mardi,42,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-10-15,Tuesday,Mardi,42,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-16,Wednesday,Mercredi,42,10,Chirurgie,390,47,56,260,130,66.7,5.5
+2024-10-16,Wednesday,Mercredi,42,10,Gynéco-Obstétrique,46,10,11,45,1,97.8,4.0
+2024-10-16,Wednesday,Mercredi,42,10,Médecine,732,82,133,654,78,89.3,6.5
+2024-10-16,Wednesday,Mercredi,42,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,68,18,79.1,25.6
+2024-10-16,Wednesday,Mercredi,42,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-17,Thursday,Jeudi,42,10,Chirurgie,390,57,52,265,125,67.9,5.5
+2024-10-17,Thursday,Jeudi,42,10,Gynéco-Obstétrique,46,11,10,46,0,100.0,4.0
+2024-10-17,Thursday,Jeudi,42,10,Médecine,732,110,92,672,60,91.8,6.5
+2024-10-17,Thursday,Jeudi,42,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,67,19,77.9,25.6
+2024-10-17,Thursday,Jeudi,42,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-18,Friday,Vendredi,42,10,Chirurgie,390,47,35,277,113,71.0,5.5
+2024-10-18,Friday,Vendredi,42,10,Gynéco-Obstétrique,46,12,9,46,0,100.0,4.0
+2024-10-18,Friday,Vendredi,42,10,Médecine,732,115,144,643,89,87.8,6.5
+2024-10-18,Friday,Vendredi,42,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-10-18,Friday,Vendredi,42,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-19,Saturday,Samedi,42,10,Chirurgie,390,40,47,270,120,69.2,5.5
+2024-10-19,Saturday,Samedi,42,10,Gynéco-Obstétrique,46,13,7,46,0,100.0,4.0
+2024-10-19,Saturday,Samedi,42,10,Médecine,732,108,103,648,84,88.5,6.5
+2024-10-19,Saturday,Samedi,42,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-10-19,Saturday,Samedi,42,10,Soins de suite et réadaptation,75,2,1,64,11,85.3,36.9
+2024-10-20,Sunday,Dimanche,42,10,Chirurgie,390,43,47,266,124,68.2,5.5
+2024-10-20,Sunday,Dimanche,42,10,Gynéco-Obstétrique,46,11,12,45,1,97.8,4.0
+2024-10-20,Sunday,Dimanche,42,10,Médecine,732,98,82,664,68,90.7,6.5
+2024-10-20,Sunday,Dimanche,42,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-10-20,Sunday,Dimanche,42,10,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-10-21,Monday,Lundi,43,10,Chirurgie,390,48,53,261,129,66.9,5.5
+2024-10-21,Monday,Lundi,43,10,Gynéco-Obstétrique,46,9,12,42,4,91.3,4.0
+2024-10-21,Monday,Lundi,43,10,Médecine,732,118,84,698,34,95.4,6.5
+2024-10-21,Monday,Lundi,43,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-10-21,Monday,Lundi,43,10,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-10-22,Tuesday,Mardi,43,10,Chirurgie,390,47,52,256,134,65.6,5.5
+2024-10-22,Tuesday,Mardi,43,10,Gynéco-Obstétrique,46,12,6,46,0,100.0,4.0
+2024-10-22,Tuesday,Mardi,43,10,Médecine,732,106,97,707,25,96.6,6.5
+2024-10-22,Tuesday,Mardi,43,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,67,19,77.9,25.6
+2024-10-22,Tuesday,Mardi,43,10,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-10-23,Wednesday,Mercredi,43,10,Chirurgie,390,48,28,276,114,70.8,5.5
+2024-10-23,Wednesday,Mercredi,43,10,Gynéco-Obstétrique,46,11,6,46,0,100.0,4.0
+2024-10-23,Wednesday,Mercredi,43,10,Médecine,732,113,116,704,28,96.2,6.5
+2024-10-23,Wednesday,Mercredi,43,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,66,20,76.7,25.6
+2024-10-23,Wednesday,Mercredi,43,10,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-10-24,Thursday,Jeudi,43,10,Chirurgie,390,40,48,268,122,68.7,5.5
+2024-10-24,Thursday,Jeudi,43,10,Gynéco-Obstétrique,46,8,15,39,7,84.8,4.0
+2024-10-24,Thursday,Jeudi,43,10,Médecine,732,121,97,728,4,99.5,6.5
+2024-10-24,Thursday,Jeudi,43,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-10-24,Thursday,Jeudi,43,10,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-10-25,Friday,Vendredi,43,10,Chirurgie,390,39,54,253,137,64.9,5.5
+2024-10-25,Friday,Vendredi,43,10,Gynéco-Obstétrique,46,9,7,41,5,89.1,4.0
+2024-10-25,Friday,Vendredi,43,10,Médecine,732,101,90,732,0,100.0,6.5
+2024-10-25,Friday,Vendredi,43,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-10-25,Friday,Vendredi,43,10,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-10-26,Saturday,Samedi,43,10,Chirurgie,390,58,57,254,136,65.1,5.5
+2024-10-26,Saturday,Samedi,43,10,Gynéco-Obstétrique,46,10,14,37,9,80.4,4.0
+2024-10-26,Saturday,Samedi,43,10,Médecine,732,98,121,709,23,96.9,6.5
+2024-10-26,Saturday,Samedi,43,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-10-26,Saturday,Samedi,43,10,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-10-27,Sunday,Dimanche,43,10,Chirurgie,390,46,59,241,149,61.8,5.5
+2024-10-27,Sunday,Dimanche,43,10,Gynéco-Obstétrique,46,7,7,37,9,80.4,4.0
+2024-10-27,Sunday,Dimanche,43,10,Médecine,732,117,88,732,0,100.0,6.5
+2024-10-27,Sunday,Dimanche,43,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-10-27,Sunday,Dimanche,43,10,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-10-28,Monday,Lundi,44,10,Chirurgie,390,48,40,249,141,63.8,5.5
+2024-10-28,Monday,Lundi,44,10,Gynéco-Obstétrique,46,12,12,37,9,80.4,4.0
+2024-10-28,Monday,Lundi,44,10,Médecine,732,119,143,708,24,96.7,6.5
+2024-10-28,Monday,Lundi,44,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,65,21,75.6,25.6
+2024-10-28,Monday,Lundi,44,10,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-10-29,Tuesday,Mardi,44,10,Chirurgie,390,43,42,250,140,64.1,5.5
+2024-10-29,Tuesday,Mardi,44,10,Gynéco-Obstétrique,46,10,6,41,5,89.1,4.0
+2024-10-29,Tuesday,Mardi,44,10,Médecine,732,112,149,671,61,91.7,6.5
+2024-10-29,Tuesday,Mardi,44,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,3,65,21,75.6,25.6
+2024-10-29,Tuesday,Mardi,44,10,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-10-30,Wednesday,Mercredi,44,10,Chirurgie,390,44,47,247,143,63.3,5.5
+2024-10-30,Wednesday,Mercredi,44,10,Gynéco-Obstétrique,46,13,13,41,5,89.1,4.0
+2024-10-30,Wednesday,Mercredi,44,10,Médecine,732,93,77,687,45,93.9,6.5
+2024-10-30,Wednesday,Mercredi,44,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,64,22,74.4,25.6
+2024-10-30,Wednesday,Mercredi,44,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-10-31,Thursday,Jeudi,44,10,Chirurgie,390,48,44,251,139,64.4,5.5
+2024-10-31,Thursday,Jeudi,44,10,Gynéco-Obstétrique,46,11,8,44,2,95.7,4.0
+2024-10-31,Thursday,Jeudi,44,10,Médecine,732,77,137,627,105,85.7,6.5
+2024-10-31,Thursday,Jeudi,44,10,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-10-31,Thursday,Jeudi,44,10,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-11-01,Friday,Vendredi,44,11,Chirurgie,390,50,56,245,145,62.8,5.5
+2024-11-01,Friday,Vendredi,44,11,Gynéco-Obstétrique,46,10,10,44,2,95.7,4.0
+2024-11-01,Friday,Vendredi,44,11,Médecine,732,115,95,647,85,88.4,6.5
+2024-11-01,Friday,Vendredi,44,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-11-01,Friday,Vendredi,44,11,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-11-02,Saturday,Samedi,44,11,Chirurgie,390,54,31,268,122,68.7,5.5
+2024-11-02,Saturday,Samedi,44,11,Gynéco-Obstétrique,46,10,14,40,6,87.0,4.0
+2024-11-02,Saturday,Samedi,44,11,Médecine,732,109,77,679,53,92.8,6.5
+2024-11-02,Saturday,Samedi,44,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-11-02,Saturday,Samedi,44,11,Soins de suite et réadaptation,75,2,1,64,11,85.3,36.9
+2024-11-03,Sunday,Dimanche,44,11,Chirurgie,390,33,57,244,146,62.6,5.5
+2024-11-03,Sunday,Dimanche,44,11,Gynéco-Obstétrique,46,11,7,44,2,95.7,4.0
+2024-11-03,Sunday,Dimanche,44,11,Médecine,732,137,107,709,23,96.9,6.5
+2024-11-03,Sunday,Dimanche,44,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-11-03,Sunday,Dimanche,44,11,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-11-04,Monday,Lundi,45,11,Chirurgie,390,37,42,239,151,61.3,5.5
+2024-11-04,Monday,Lundi,45,11,Gynéco-Obstétrique,46,12,11,45,1,97.8,4.0
+2024-11-04,Monday,Lundi,45,11,Médecine,732,107,124,692,40,94.5,6.5
+2024-11-04,Monday,Lundi,45,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-11-04,Monday,Lundi,45,11,Soins de suite et réadaptation,75,2,1,65,10,86.7,36.9
+2024-11-05,Tuesday,Mardi,45,11,Chirurgie,390,39,27,251,139,64.4,5.5
+2024-11-05,Tuesday,Mardi,45,11,Gynéco-Obstétrique,46,11,14,42,4,91.3,4.0
+2024-11-05,Tuesday,Mardi,45,11,Médecine,732,113,111,694,38,94.8,6.5
+2024-11-05,Tuesday,Mardi,45,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,64,22,74.4,25.6
+2024-11-05,Tuesday,Mardi,45,11,Soins de suite et réadaptation,75,2,2,65,10,86.7,36.9
+2024-11-06,Wednesday,Mercredi,45,11,Chirurgie,390,51,52,250,140,64.1,5.5
+2024-11-06,Wednesday,Mercredi,45,11,Gynéco-Obstétrique,46,8,10,40,6,87.0,4.0
+2024-11-06,Wednesday,Mercredi,45,11,Médecine,732,92,116,670,62,91.5,6.5
+2024-11-06,Wednesday,Mercredi,45,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,65,21,75.6,25.6
+2024-11-06,Wednesday,Mercredi,45,11,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-11-07,Thursday,Jeudi,45,11,Chirurgie,390,43,27,266,124,68.2,5.5
+2024-11-07,Thursday,Jeudi,45,11,Gynéco-Obstétrique,46,9,6,43,3,93.5,4.0
+2024-11-07,Thursday,Jeudi,45,11,Médecine,732,135,130,675,57,92.2,6.5
+2024-11-07,Thursday,Jeudi,45,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-11-07,Thursday,Jeudi,45,11,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-11-08,Friday,Vendredi,45,11,Chirurgie,390,43,52,257,133,65.9,5.5
+2024-11-08,Friday,Vendredi,45,11,Gynéco-Obstétrique,46,10,15,38,8,82.6,4.0
+2024-11-08,Friday,Vendredi,45,11,Médecine,732,130,93,712,20,97.3,6.5
+2024-11-08,Friday,Vendredi,45,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,64,22,74.4,25.6
+2024-11-08,Friday,Vendredi,45,11,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-11-09,Saturday,Samedi,45,11,Chirurgie,390,37,48,246,144,63.1,5.5
+2024-11-09,Saturday,Samedi,45,11,Gynéco-Obstétrique,46,7,9,36,10,78.3,4.0
+2024-11-09,Saturday,Samedi,45,11,Médecine,732,89,106,695,37,94.9,6.5
+2024-11-09,Saturday,Samedi,45,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-11-09,Saturday,Samedi,45,11,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-11-10,Sunday,Dimanche,45,11,Chirurgie,390,47,49,244,146,62.6,5.5
+2024-11-10,Sunday,Dimanche,45,11,Gynéco-Obstétrique,46,11,9,38,8,82.6,4.0
+2024-11-10,Sunday,Dimanche,45,11,Médecine,732,106,130,671,61,91.7,6.5
+2024-11-10,Sunday,Dimanche,45,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,65,21,75.6,25.6
+2024-11-10,Sunday,Dimanche,45,11,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-11-11,Monday,Lundi,46,11,Chirurgie,390,48,35,257,133,65.9,5.5
+2024-11-11,Monday,Lundi,46,11,Gynéco-Obstétrique,46,10,7,41,5,89.1,4.0
+2024-11-11,Monday,Lundi,46,11,Médecine,732,78,134,615,117,84.0,6.5
+2024-11-11,Monday,Lundi,46,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,66,20,76.7,25.6
+2024-11-11,Monday,Lundi,46,11,Soins de suite et réadaptation,75,2,1,64,11,85.3,36.9
+2024-11-12,Tuesday,Mardi,46,11,Chirurgie,390,56,45,268,122,68.7,5.5
+2024-11-12,Tuesday,Mardi,46,11,Gynéco-Obstétrique,46,10,8,43,3,93.5,4.0
+2024-11-12,Tuesday,Mardi,46,11,Médecine,732,102,86,631,101,86.2,6.5
+2024-11-12,Tuesday,Mardi,46,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,66,20,76.7,25.6
+2024-11-12,Tuesday,Mardi,46,11,Soins de suite et réadaptation,75,2,1,65,10,86.7,36.9
+2024-11-13,Wednesday,Mercredi,46,11,Chirurgie,390,47,39,276,114,70.8,5.5
+2024-11-13,Wednesday,Mercredi,46,11,Gynéco-Obstétrique,46,7,13,37,9,80.4,4.0
+2024-11-13,Wednesday,Mercredi,46,11,Médecine,732,89,64,656,76,89.6,6.5
+2024-11-13,Wednesday,Mercredi,46,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,65,21,75.6,25.6
+2024-11-13,Wednesday,Mercredi,46,11,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-11-14,Thursday,Jeudi,46,11,Chirurgie,390,44,41,279,111,71.5,5.5
+2024-11-14,Thursday,Jeudi,46,11,Gynéco-Obstétrique,46,11,9,39,7,84.8,4.0
+2024-11-14,Thursday,Jeudi,46,11,Médecine,732,118,102,672,60,91.8,6.5
+2024-11-14,Thursday,Jeudi,46,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-11-14,Thursday,Jeudi,46,11,Soins de suite et réadaptation,75,2,1,66,9,88.0,36.9
+2024-11-15,Friday,Vendredi,46,11,Chirurgie,390,46,68,257,133,65.9,5.5
+2024-11-15,Friday,Vendredi,46,11,Gynéco-Obstétrique,46,10,11,38,8,82.6,4.0
+2024-11-15,Friday,Vendredi,46,11,Médecine,732,85,76,681,51,93.0,6.5
+2024-11-15,Friday,Vendredi,46,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,64,22,74.4,25.6
+2024-11-15,Friday,Vendredi,46,11,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-11-16,Saturday,Samedi,46,11,Chirurgie,390,37,31,263,127,67.4,5.5
+2024-11-16,Saturday,Samedi,46,11,Gynéco-Obstétrique,46,10,11,37,9,80.4,4.0
+2024-11-16,Saturday,Samedi,46,11,Médecine,732,100,139,642,90,87.7,6.5
+2024-11-16,Saturday,Samedi,46,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-11-16,Saturday,Samedi,46,11,Soins de suite et réadaptation,75,2,2,66,9,88.0,36.9
+2024-11-17,Sunday,Dimanche,46,11,Chirurgie,390,58,45,276,114,70.8,5.5
+2024-11-17,Sunday,Dimanche,46,11,Gynéco-Obstétrique,46,9,11,35,11,76.1,4.0
+2024-11-17,Sunday,Dimanche,46,11,Médecine,732,101,69,674,58,92.1,6.5
+2024-11-17,Sunday,Dimanche,46,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-11-17,Sunday,Dimanche,46,11,Soins de suite et réadaptation,75,2,1,67,8,89.3,36.9
+2024-11-18,Monday,Lundi,47,11,Chirurgie,390,42,60,258,132,66.2,5.5
+2024-11-18,Monday,Lundi,47,11,Gynéco-Obstétrique,46,10,9,36,10,78.3,4.0
+2024-11-18,Monday,Lundi,47,11,Médecine,732,101,98,677,55,92.5,6.5
+2024-11-18,Monday,Lundi,47,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-11-18,Monday,Lundi,47,11,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-11-19,Tuesday,Mardi,47,11,Chirurgie,390,43,64,237,153,60.8,5.5
+2024-11-19,Tuesday,Mardi,47,11,Gynéco-Obstétrique,46,8,9,35,11,76.1,4.0
+2024-11-19,Tuesday,Mardi,47,11,Médecine,732,73,103,647,85,88.4,6.5
+2024-11-19,Tuesday,Mardi,47,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-11-19,Tuesday,Mardi,47,11,Soins de suite et réadaptation,75,2,1,68,7,90.7,36.9
+2024-11-20,Wednesday,Mercredi,47,11,Chirurgie,390,52,38,251,139,64.4,5.5
+2024-11-20,Wednesday,Mercredi,47,11,Gynéco-Obstétrique,46,9,7,37,9,80.4,4.0
+2024-11-20,Wednesday,Mercredi,47,11,Médecine,732,101,113,635,97,86.7,6.5
+2024-11-20,Wednesday,Mercredi,47,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,64,22,74.4,25.6
+2024-11-20,Wednesday,Mercredi,47,11,Soins de suite et réadaptation,75,1,1,68,7,90.7,36.9
+2024-11-21,Thursday,Jeudi,47,11,Chirurgie,390,62,40,273,117,70.0,5.5
+2024-11-21,Thursday,Jeudi,47,11,Gynéco-Obstétrique,46,9,7,39,7,84.8,4.0
+2024-11-21,Thursday,Jeudi,47,11,Médecine,732,134,119,650,82,88.8,6.5
+2024-11-21,Thursday,Jeudi,47,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-11-21,Thursday,Jeudi,47,11,Soins de suite et réadaptation,75,1,1,68,7,90.7,36.9
+2024-11-22,Friday,Vendredi,47,11,Chirurgie,390,53,52,274,116,70.3,5.5
+2024-11-22,Friday,Vendredi,47,11,Gynéco-Obstétrique,46,13,12,40,6,87.0,4.0
+2024-11-22,Friday,Vendredi,47,11,Médecine,732,101,77,674,58,92.1,6.5
+2024-11-22,Friday,Vendredi,47,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-11-22,Friday,Vendredi,47,11,Soins de suite et réadaptation,75,1,1,68,7,90.7,36.9
+2024-11-23,Saturday,Samedi,47,11,Chirurgie,390,57,65,266,124,68.2,5.5
+2024-11-23,Saturday,Samedi,47,11,Gynéco-Obstétrique,46,13,7,46,0,100.0,4.0
+2024-11-23,Saturday,Samedi,47,11,Médecine,732,137,104,707,25,96.6,6.5
+2024-11-23,Saturday,Samedi,47,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,63,23,73.3,25.6
+2024-11-23,Saturday,Samedi,47,11,Soins de suite et réadaptation,75,1,2,67,8,89.3,36.9
+2024-11-24,Sunday,Dimanche,47,11,Chirurgie,390,47,41,272,118,69.7,5.5
+2024-11-24,Sunday,Dimanche,47,11,Gynéco-Obstétrique,46,10,8,46,0,100.0,4.0
+2024-11-24,Sunday,Dimanche,47,11,Médecine,732,105,108,704,28,96.2,6.5
+2024-11-24,Sunday,Dimanche,47,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,64,22,74.4,25.6
+2024-11-24,Sunday,Dimanche,47,11,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-11-25,Monday,Lundi,48,11,Chirurgie,390,50,42,280,110,71.8,5.5
+2024-11-25,Monday,Lundi,48,11,Gynéco-Obstétrique,46,9,9,46,0,100.0,4.0
+2024-11-25,Monday,Lundi,48,11,Médecine,732,108,105,707,25,96.6,6.5
+2024-11-25,Monday,Lundi,48,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-11-25,Monday,Lundi,48,11,Soins de suite et réadaptation,75,2,1,68,7,90.7,36.9
+2024-11-26,Tuesday,Mardi,48,11,Chirurgie,390,62,52,290,100,74.4,5.5
+2024-11-26,Tuesday,Mardi,48,11,Gynéco-Obstétrique,46,12,10,46,0,100.0,4.0
+2024-11-26,Tuesday,Mardi,48,11,Médecine,732,96,96,707,25,96.6,6.5
+2024-11-26,Tuesday,Mardi,48,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-11-26,Tuesday,Mardi,48,11,Soins de suite et réadaptation,75,1,1,68,7,90.7,36.9
+2024-11-27,Wednesday,Mercredi,48,11,Chirurgie,390,45,54,281,109,72.1,5.5
+2024-11-27,Wednesday,Mercredi,48,11,Gynéco-Obstétrique,46,12,12,46,0,100.0,4.0
+2024-11-27,Wednesday,Mercredi,48,11,Médecine,732,104,96,715,17,97.7,6.5
+2024-11-27,Wednesday,Mercredi,48,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-11-27,Wednesday,Mercredi,48,11,Soins de suite et réadaptation,75,2,1,69,6,92.0,36.9
+2024-11-28,Thursday,Jeudi,48,11,Chirurgie,390,38,41,278,112,71.3,5.5
+2024-11-28,Thursday,Jeudi,48,11,Gynéco-Obstétrique,46,13,8,46,0,100.0,4.0
+2024-11-28,Thursday,Jeudi,48,11,Médecine,732,94,112,697,35,95.2,6.5
+2024-11-28,Thursday,Jeudi,48,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-11-28,Thursday,Jeudi,48,11,Soins de suite et réadaptation,75,1,2,68,7,90.7,36.9
+2024-11-29,Friday,Vendredi,48,11,Chirurgie,390,56,43,291,99,74.6,5.5
+2024-11-29,Friday,Vendredi,48,11,Gynéco-Obstétrique,46,12,14,44,2,95.7,4.0
+2024-11-29,Friday,Vendredi,48,11,Médecine,732,101,139,659,73,90.0,6.5
+2024-11-29,Friday,Vendredi,48,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-11-29,Friday,Vendredi,48,11,Soins de suite et réadaptation,75,1,2,67,8,89.3,36.9
+2024-11-30,Saturday,Samedi,48,11,Chirurgie,390,40,58,273,117,70.0,5.5
+2024-11-30,Saturday,Samedi,48,11,Gynéco-Obstétrique,46,8,13,39,7,84.8,4.0
+2024-11-30,Saturday,Samedi,48,11,Médecine,732,73,123,609,123,83.2,6.5
+2024-11-30,Saturday,Samedi,48,11,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-11-30,Saturday,Samedi,48,11,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-12-01,Sunday,Dimanche,48,12,Chirurgie,390,56,56,273,117,70.0,5.5
+2024-12-01,Sunday,Dimanche,48,12,Gynéco-Obstétrique,46,10,9,40,6,87.0,4.0
+2024-12-01,Sunday,Dimanche,48,12,Médecine,732,125,56,678,54,92.6,6.5
+2024-12-01,Sunday,Dimanche,48,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-12-01,Sunday,Dimanche,48,12,Soins de suite et réadaptation,75,1,1,67,8,89.3,36.9
+2024-12-02,Monday,Lundi,49,12,Chirurgie,390,54,42,285,105,73.1,5.5
+2024-12-02,Monday,Lundi,49,12,Gynéco-Obstétrique,46,9,8,41,5,89.1,4.0
+2024-12-02,Monday,Lundi,49,12,Médecine,732,100,96,682,50,93.2,6.5
+2024-12-02,Monday,Lundi,49,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,62,24,72.1,25.6
+2024-12-02,Monday,Lundi,49,12,Soins de suite et réadaptation,75,1,2,66,9,88.0,36.9
+2024-12-03,Tuesday,Mardi,49,12,Chirurgie,390,37,67,255,135,65.4,5.5
+2024-12-03,Tuesday,Mardi,49,12,Gynéco-Obstétrique,46,13,10,44,2,95.7,4.0
+2024-12-03,Tuesday,Mardi,49,12,Médecine,732,83,88,677,55,92.5,6.5
+2024-12-03,Tuesday,Mardi,49,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,63,23,73.3,25.6
+2024-12-03,Tuesday,Mardi,49,12,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-12-04,Wednesday,Mercredi,49,12,Chirurgie,390,45,44,256,134,65.6,5.5
+2024-12-04,Wednesday,Mercredi,49,12,Gynéco-Obstétrique,46,11,9,46,0,100.0,4.0
+2024-12-04,Wednesday,Mercredi,49,12,Médecine,732,87,140,624,108,85.2,6.5
+2024-12-04,Wednesday,Mercredi,49,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-12-04,Wednesday,Mercredi,49,12,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-12-05,Thursday,Jeudi,49,12,Chirurgie,390,57,51,262,128,67.2,5.5
+2024-12-05,Thursday,Jeudi,49,12,Gynéco-Obstétrique,46,9,13,42,4,91.3,4.0
+2024-12-05,Thursday,Jeudi,49,12,Médecine,732,120,120,624,108,85.2,6.5
+2024-12-05,Thursday,Jeudi,49,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,63,23,73.3,25.6
+2024-12-05,Thursday,Jeudi,49,12,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-12-06,Friday,Vendredi,49,12,Chirurgie,390,50,66,246,144,63.1,5.5
+2024-12-06,Friday,Vendredi,49,12,Gynéco-Obstétrique,46,8,9,41,5,89.1,4.0
+2024-12-06,Friday,Vendredi,49,12,Médecine,732,116,74,666,66,91.0,6.5
+2024-12-06,Friday,Vendredi,49,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,62,24,72.1,25.6
+2024-12-06,Friday,Vendredi,49,12,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-12-07,Saturday,Samedi,49,12,Chirurgie,390,43,53,236,154,60.5,5.5
+2024-12-07,Saturday,Samedi,49,12,Gynéco-Obstétrique,46,10,10,41,5,89.1,4.0
+2024-12-07,Saturday,Samedi,49,12,Médecine,732,97,112,651,81,88.9,6.5
+2024-12-07,Saturday,Samedi,49,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,61,25,70.9,25.6
+2024-12-07,Saturday,Samedi,49,12,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-12-08,Sunday,Dimanche,49,12,Chirurgie,390,48,45,239,151,61.3,5.5
+2024-12-08,Sunday,Dimanche,49,12,Gynéco-Obstétrique,46,10,11,40,6,87.0,4.0
+2024-12-08,Sunday,Dimanche,49,12,Médecine,732,86,114,623,109,85.1,6.5
+2024-12-08,Sunday,Dimanche,49,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,62,24,72.1,25.6
+2024-12-08,Sunday,Dimanche,49,12,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-12-09,Monday,Lundi,50,12,Chirurgie,390,58,47,250,140,64.1,5.5
+2024-12-09,Monday,Lundi,50,12,Gynéco-Obstétrique,46,11,11,40,6,87.0,4.0
+2024-12-09,Monday,Lundi,50,12,Médecine,732,101,88,636,96,86.9,6.5
+2024-12-09,Monday,Lundi,50,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,61,25,70.9,25.6
+2024-12-09,Monday,Lundi,50,12,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-12-10,Tuesday,Mardi,50,12,Chirurgie,390,51,55,246,144,63.1,5.5
+2024-12-10,Tuesday,Mardi,50,12,Gynéco-Obstétrique,46,8,9,39,7,84.8,4.0
+2024-12-10,Tuesday,Mardi,50,12,Médecine,732,116,106,646,86,88.3,6.5
+2024-12-10,Tuesday,Mardi,50,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,61,25,70.9,25.6
+2024-12-10,Tuesday,Mardi,50,12,Soins de suite et réadaptation,75,1,1,66,9,88.0,36.9
+2024-12-11,Wednesday,Mercredi,50,12,Chirurgie,390,45,37,254,136,65.1,5.5
+2024-12-11,Wednesday,Mercredi,50,12,Gynéco-Obstétrique,46,12,11,40,6,87.0,4.0
+2024-12-11,Wednesday,Mercredi,50,12,Médecine,732,99,122,623,109,85.1,6.5
+2024-12-11,Wednesday,Mercredi,50,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,61,25,70.9,25.6
+2024-12-11,Wednesday,Mercredi,50,12,Soins de suite et réadaptation,75,1,2,65,10,86.7,36.9
+2024-12-12,Thursday,Jeudi,50,12,Chirurgie,390,40,28,266,124,68.2,5.5
+2024-12-12,Thursday,Jeudi,50,12,Gynéco-Obstétrique,46,8,10,38,8,82.6,4.0
+2024-12-12,Thursday,Jeudi,50,12,Médecine,732,88,107,604,128,82.5,6.5
+2024-12-12,Thursday,Jeudi,50,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,61,25,70.9,25.6
+2024-12-12,Thursday,Jeudi,50,12,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-12-13,Friday,Vendredi,50,12,Chirurgie,390,62,37,291,99,74.6,5.5
+2024-12-13,Friday,Vendredi,50,12,Gynéco-Obstétrique,46,7,9,36,10,78.3,4.0
+2024-12-13,Friday,Vendredi,50,12,Médecine,732,114,87,631,101,86.2,6.5
+2024-12-13,Friday,Vendredi,50,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,62,24,72.1,25.6
+2024-12-13,Friday,Vendredi,50,12,Soins de suite et réadaptation,75,1,1,65,10,86.7,36.9
+2024-12-14,Saturday,Samedi,50,12,Chirurgie,390,46,49,288,102,73.8,5.5
+2024-12-14,Saturday,Samedi,50,12,Gynéco-Obstétrique,46,13,7,42,4,91.3,4.0
+2024-12-14,Saturday,Samedi,50,12,Médecine,732,110,72,669,63,91.4,6.5
+2024-12-14,Saturday,Samedi,50,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-12-14,Saturday,Samedi,50,12,Soins de suite et réadaptation,75,2,1,66,9,88.0,36.9
+2024-12-15,Sunday,Dimanche,50,12,Chirurgie,390,49,60,277,113,71.0,5.5
+2024-12-15,Sunday,Dimanche,50,12,Gynéco-Obstétrique,46,9,12,39,7,84.8,4.0
+2024-12-15,Sunday,Dimanche,50,12,Médecine,732,120,99,690,42,94.3,6.5
+2024-12-15,Sunday,Dimanche,50,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-12-15,Sunday,Dimanche,50,12,Soins de suite et réadaptation,75,1,2,65,10,86.7,36.9
+2024-12-16,Monday,Lundi,51,12,Chirurgie,390,53,44,286,104,73.3,5.5
+2024-12-16,Monday,Lundi,51,12,Gynéco-Obstétrique,46,7,8,38,8,82.6,4.0
+2024-12-16,Monday,Lundi,51,12,Médecine,732,97,128,659,73,90.0,6.5
+2024-12-16,Monday,Lundi,51,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,1,64,22,74.4,25.6
+2024-12-16,Monday,Lundi,51,12,Soins de suite et réadaptation,75,1,2,64,11,85.3,36.9
+2024-12-17,Tuesday,Mardi,51,12,Chirurgie,390,46,54,278,112,71.3,5.5
+2024-12-17,Tuesday,Mardi,51,12,Gynéco-Obstétrique,46,11,8,41,5,89.1,4.0
+2024-12-17,Tuesday,Mardi,51,12,Médecine,732,94,72,681,51,93.0,6.5
+2024-12-17,Tuesday,Mardi,51,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,1,65,21,75.6,25.6
+2024-12-17,Tuesday,Mardi,51,12,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-12-18,Wednesday,Mercredi,51,12,Chirurgie,390,45,66,257,133,65.9,5.5
+2024-12-18,Wednesday,Mercredi,51,12,Gynéco-Obstétrique,46,10,11,40,6,87.0,4.0
+2024-12-18,Wednesday,Mercredi,51,12,Médecine,732,80,117,644,88,88.0,6.5
+2024-12-18,Wednesday,Mercredi,51,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-12-18,Wednesday,Mercredi,51,12,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-12-19,Thursday,Jeudi,51,12,Chirurgie,390,51,53,255,135,65.4,5.5
+2024-12-19,Thursday,Jeudi,51,12,Gynéco-Obstétrique,46,11,10,41,5,89.1,4.0
+2024-12-19,Thursday,Jeudi,51,12,Médecine,732,85,133,596,136,81.4,6.5
+2024-12-19,Thursday,Jeudi,51,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-12-19,Thursday,Jeudi,51,12,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-12-20,Friday,Vendredi,51,12,Chirurgie,390,52,57,250,140,64.1,5.5
+2024-12-20,Friday,Vendredi,51,12,Gynéco-Obstétrique,46,9,11,39,7,84.8,4.0
+2024-12-20,Friday,Vendredi,51,12,Médecine,732,73,122,547,185,74.7,6.5
+2024-12-20,Friday,Vendredi,51,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,65,21,75.6,25.6
+2024-12-20,Friday,Vendredi,51,12,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-12-21,Saturday,Samedi,51,12,Chirurgie,390,48,33,265,125,67.9,5.5
+2024-12-21,Saturday,Samedi,51,12,Gynéco-Obstétrique,46,10,10,39,7,84.8,4.0
+2024-12-21,Saturday,Samedi,51,12,Médecine,732,108,82,573,159,78.3,6.5
+2024-12-21,Saturday,Samedi,51,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,64,22,74.4,25.6
+2024-12-21,Saturday,Samedi,51,12,Soins de suite et réadaptation,75,1,1,64,11,85.3,36.9
+2024-12-22,Sunday,Dimanche,51,12,Chirurgie,390,50,41,274,116,70.3,5.5
+2024-12-22,Sunday,Dimanche,51,12,Gynéco-Obstétrique,46,9,9,39,7,84.8,4.0
+2024-12-22,Sunday,Dimanche,51,12,Médecine,732,96,95,574,158,78.4,6.5
+2024-12-22,Sunday,Dimanche,51,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,63,23,73.3,25.6
+2024-12-22,Sunday,Dimanche,51,12,Soins de suite et réadaptation,75,1,2,63,12,84.0,36.9
+2024-12-23,Monday,Lundi,52,12,Chirurgie,390,43,55,262,128,67.2,5.5
+2024-12-23,Monday,Lundi,52,12,Gynéco-Obstétrique,46,8,9,38,8,82.6,4.0
+2024-12-23,Monday,Lundi,52,12,Médecine,732,104,107,571,161,78.0,6.5
+2024-12-23,Monday,Lundi,52,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,2,64,22,74.4,25.6
+2024-12-23,Monday,Lundi,52,12,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-12-24,Tuesday,Mardi,52,12,Chirurgie,390,56,47,271,119,69.5,5.5
+2024-12-24,Tuesday,Mardi,52,12,Gynéco-Obstétrique,46,9,7,40,6,87.0,4.0
+2024-12-24,Tuesday,Mardi,52,12,Médecine,732,107,90,588,144,80.3,6.5
+2024-12-24,Tuesday,Mardi,52,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,64,22,74.4,25.6
+2024-12-24,Tuesday,Mardi,52,12,Soins de suite et réadaptation,75,1,1,63,12,84.0,36.9
+2024-12-25,Wednesday,Mercredi,52,12,Chirurgie,390,49,66,254,136,65.1,5.5
+2024-12-25,Wednesday,Mercredi,52,12,Gynéco-Obstétrique,46,10,10,40,6,87.0,4.0
+2024-12-25,Wednesday,Mercredi,52,12,Médecine,732,99,89,598,134,81.7,6.5
+2024-12-25,Wednesday,Mercredi,52,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,3,63,23,73.3,25.6
+2024-12-25,Wednesday,Mercredi,52,12,Soins de suite et réadaptation,75,1,2,62,13,82.7,36.9
+2024-12-26,Thursday,Jeudi,52,12,Chirurgie,390,49,64,239,151,61.3,5.5
+2024-12-26,Thursday,Jeudi,52,12,Gynéco-Obstétrique,46,11,9,42,4,91.3,4.0
+2024-12-26,Thursday,Jeudi,52,12,Médecine,732,110,60,648,84,88.5,6.5
+2024-12-26,Thursday,Jeudi,52,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,3,61,25,70.9,25.6
+2024-12-26,Thursday,Jeudi,52,12,Soins de suite et réadaptation,75,1,1,62,13,82.7,36.9
+2024-12-27,Friday,Vendredi,52,12,Chirurgie,390,51,28,262,128,67.2,5.5
+2024-12-27,Friday,Vendredi,52,12,Gynéco-Obstétrique,46,11,11,42,4,91.3,4.0
+2024-12-27,Friday,Vendredi,52,12,Médecine,732,84,114,618,114,84.4,6.5
+2024-12-27,Friday,Vendredi,52,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,61,25,70.9,25.6
+2024-12-27,Friday,Vendredi,52,12,Soins de suite et réadaptation,75,1,2,61,14,81.3,36.9
+2024-12-28,Saturday,Samedi,52,12,Chirurgie,390,53,51,264,126,67.7,5.5
+2024-12-28,Saturday,Samedi,52,12,Gynéco-Obstétrique,46,11,8,45,1,97.8,4.0
+2024-12-28,Saturday,Samedi,52,12,Médecine,732,108,91,635,97,86.7,6.5
+2024-12-28,Saturday,Samedi,52,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,61,25,70.9,25.6
+2024-12-28,Saturday,Samedi,52,12,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-12-29,Sunday,Dimanche,52,12,Chirurgie,390,56,54,266,124,68.2,5.5
+2024-12-29,Sunday,Dimanche,52,12,Gynéco-Obstétrique,46,10,12,43,3,93.5,4.0
+2024-12-29,Sunday,Dimanche,52,12,Médecine,732,105,104,636,96,86.9,6.5
+2024-12-29,Sunday,Dimanche,52,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,1,2,60,26,69.8,25.6
+2024-12-29,Sunday,Dimanche,52,12,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-12-30,Monday,Lundi,1,12,Chirurgie,390,46,36,276,114,70.8,5.5
+2024-12-30,Monday,Lundi,1,12,Gynéco-Obstétrique,46,10,6,46,0,100.0,4.0
+2024-12-30,Monday,Lundi,1,12,Médecine,732,96,82,650,82,88.8,6.5
+2024-12-30,Monday,Lundi,1,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,3,1,62,24,72.1,25.6
+2024-12-30,Monday,Lundi,1,12,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9
+2024-12-31,Tuesday,Mardi,1,12,Chirurgie,390,46,41,281,109,72.1,5.5
+2024-12-31,Tuesday,Mardi,1,12,Gynéco-Obstétrique,46,10,16,40,6,87.0,4.0
+2024-12-31,Tuesday,Mardi,1,12,Médecine,732,108,80,678,54,92.6,6.5
+2024-12-31,Tuesday,Mardi,1,12,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86,2,2,62,24,72.1,25.6
+2024-12-31,Tuesday,Mardi,1,12,Soins de suite et réadaptation,75,1,1,61,14,81.3,36.9

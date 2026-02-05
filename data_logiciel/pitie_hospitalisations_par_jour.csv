@@ -1,0 +1,6 @@
+Annee,Discipline,Lits,Hospitalisations_Completes,Jours_Hospitalisation,Taux_Occupation_%,Hospitalisations_Partielles,Passages_Urgences,Hospitalisations_par_jour,Duree_moyenne_sejour_jours,Lits_occupes_par_jour,Taux_occupation_calcule_%
+2024,Médecine,732.0,38495.0,248479.0,231.0,29715.0,67129.0,105.5,6.5,680.8,93.0
+2024,Chirurgie,390.0,17406.0,96043.0,54.0,15324.0,,47.7,5.5,263.1,67.5
+2024,Psychiatrie (y.c. Toxicomanie et Alcoolisme jusqu'en 1998),86.0,940.0,24108.0,49.0,7762.0,,2.6,25.6,66.0,76.7
+2024,Soins de suite et réadaptation,75.0,646.0,23827.0,27.0,5949.0,,1.8,36.9,65.3,87.1
+2024,Gynéco-Obstétrique,46.0,3792.0,15077.0,7.0,1220.0,,10.4,4.0,41.3,89.8
